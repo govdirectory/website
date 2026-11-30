@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q4294535">Ministry of Education and Research</a></li><li>Official website: <a href="http://www.csn.se">www.csn.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-60-18-60-00">&#43;46-60-18-60-00</a></li>
-                    <li>Led by: Christina Forsberg</li>
+                    <li>Led by: Christina Henryson</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-1071">Förordning (2007:1071) med instruktion för Centrala studiestödsnämnden</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@csn.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Örnsköldsvik Municipality</h1><p lang="en">municipality in Västernorrland County, Sweden</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.ornskoldsvik.se">www.ornskoldsvik.se</a></li>
+                <ul><li>Official website: <a href="https://www.ornskoldsvik.se">www.ornskoldsvik.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-660-880-00">&#43;46-660-880-00</a></li>
                     <li>Led by: Anna-Britta Åkerlind</li>
                     <li>Main regulatory text: <a href="https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725">Kommunallag (2017:725)</a></li>
@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.ornskoldsvik.se/om-kommunen/medverka-och-vara-delaktig/skicka-in-medborgarforslag?qs=Skicka%20in%20medborgarf%C3%B6rslag">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,15 +124,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mittornskoldsvik/">mittornskoldsvik</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/ornskoldsvikskommun.krisinformation">ornskoldsvikskommun.krisinformation</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/ornskoldsvikskommun">ornskoldsvikskommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCwDyQDSN4S3xxtU7QaaTozg">UCwDyQDSN4S3xxtU7QaaTozg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -214,7 +214,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

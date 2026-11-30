@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,7 +119,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/respublica_dagestan">respublica_dagestan</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/respublica_dagestan">respublica_dagestan</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -195,7 +195,7 @@
   "@type": "GovernmentOrganization",
   "description": "","additionalType": "http://www.wikidata.org/entity/Q7188",
   "url": "https://www.govdirectory.org/russia/Q60851780",
-  "sameAs": ["https://www.instagram.com/pravitelstvo_rd/","https://vk.com/respublica_dagestan","https://t.me/s/pravitelstvord","https://ok.ru/group/56448996540592","http://wikidata.org/entity/Q60851780"],
+  "sameAs": ["https://www.instagram.com/pravitelstvo_rd/","https://vk.ru/respublica_dagestan","https://t.me/s/pravitelstvord","https://ok.ru/group/56448996540592","http://wikidata.org/entity/Q60851780"],
   "name": "Government of the Republic of Dagestan"
 }
 </script>
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

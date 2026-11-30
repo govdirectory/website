@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Storfors Municipality</h1><p lang="en">municipality in Värmland County, Sweden</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.storfors.se">www.storfors.se</a></li>
+                <ul><li>Official website: <a href="https://www.storfors.se">www.storfors.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-550-65100">&#43;46-550-65100</a></li>
                     <li>Led by: Eva-Lotta Härdig Eriksson</li>
                     <li>Main regulatory text: <a href="https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725">Kommunallag (2017:725)</a></li>
@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.storfors.se/kommunochpolitik/dialogochsynpunkter/medborgarforslag.4.77c9f5d914487e726e1111f.html">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +124,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/storfors.kommun/">storfors.kommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/storfors.kommun">storfors.kommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCCoQZg4FMAaKQR3svnByziA">UCCoQZg4FMAaKQR3svnByziA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -210,7 +210,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

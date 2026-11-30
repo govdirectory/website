@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.midis.gob.pe">www.midis.gob.pe</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
-                    <li>Led by: Lesly Shica Seguil</li>
+                    <li>Led by: Maritza Canales</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,16 +122,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/midisperu/">midisperu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/MidisPeru">MidisPeru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCJjoeDnZOT3PdGxQRZTSa3g">UCJjoeDnZOT3PdGxQRZTSa3g</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
-        <td><a rel="nofollow" href="https://www.flickr.com/people/midisperu">midisperu</a></td>
+        <td><a rel="nofollow" href="https://www.flickr.com/people/194632620@N02">194632620@N02</a></td>
     </tr>
     </table>
 
@@ -199,7 +199,7 @@
   "@type": "GovernmentOrganization",
   "description": "government ministry of Peru","additionalType": "http://www.wikidata.org/entity/Q6017592",
   "url": "https://www.govdirectory.org/peru/Q6017251",
-  "sameAs": ["https://x.com/MidisPeru","https://www.instagram.com/midisperu/","https://www.facebook.com/MidisPeru","https://www.youtube.com/channel/UCJjoeDnZOT3PdGxQRZTSa3g","https://www.flickr.com/people/midisperu","http://wikidata.org/entity/Q6017251"],
+  "sameAs": ["https://x.com/MidisPeru","https://www.instagram.com/midisperu/","https://www.facebook.com/MidisPeru","https://www.youtube.com/channel/UCJjoeDnZOT3PdGxQRZTSa3g","https://www.flickr.com/people/194632620@N02","http://wikidata.org/entity/Q6017251"],
   "name": "Ministry of Development and Social Inclusion"
 }
 </script>
@@ -208,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

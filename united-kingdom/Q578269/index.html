@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="United Kingdom government department">
+    <meta name="description" content="economic and finance ministry of the United Kingdom government, managing public spending and economic policy; originating from the medieval Exchequer, formally established as a department in 1660 following the Stuart Restoration">
 
     <noscript>
         <style>
@@ -83,11 +83,11 @@
             <a class="btn rounded" href="/united-kingdom/">United Kingdom</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q578269" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q578269%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">HM Treasury</h1><p lang="en">United Kingdom government department</p><div class="header-lower">
+        <h1 lang="en">HM Treasury</h1><p lang="en">economic and finance ministry of the United Kingdom government, managing public spending and economic policy; originating from the medieval Exchequer, formally established as a department in 1660 following the Stuart Restoration</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://gov.uk/hm-treasury">gov.uk/hm-treasury</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
-                    <li>Led by: Rachel Reeves</li>
+                    <li>Led by: John Healey</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,11 +122,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ukhmtreasury/">ukhmtreasury</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/hmtreasury">hmtreasury</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCaZbLIRyiCKiIcdASOs7_Lg">UCaZbLIRyiCKiIcdASOs7_Lg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -197,7 +197,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "United Kingdom government department","additionalType": "http://www.wikidata.org/entity/Q2500378",
+  "description": "economic and finance ministry of the United Kingdom government, managing public spending and economic policy; originating from the medieval Exchequer, formally established as a department in 1660 following the Stuart Restoration","additionalType": "http://www.wikidata.org/entity/Q2500378",
   "url": "https://www.govdirectory.org/united-kingdom/Q578269",
   "sameAs": ["https://x.com/hmtreasury","https://www.instagram.com/ukhmtreasury/","https://www.facebook.com/hmtreasury","https://www.youtube.com/channel/UCaZbLIRyiCKiIcdASOs7_Lg","https://www.linkedin.com/company/hm-treasury/","http://wikidata.org/entity/Q578269"],
   "name": "HM Treasury"
@@ -208,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

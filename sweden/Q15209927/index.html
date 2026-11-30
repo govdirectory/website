@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.konkurrensverket.se">www.konkurrensverket.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-700-16-00">&#43;46-8-700-16-00</a></li>
-                    <li>Led by: Rikard Jermsten</li>
+                    <li>Led by: Hanna Witt</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-1117">Förordning (2007:1117) med instruktion för Konkurrensverket</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:konkurrensverket@kkv.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

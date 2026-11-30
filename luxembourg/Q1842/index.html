@@ -88,7 +88,7 @@
                 <ul><li>Official website: <a href="https://www.vdl.lu/">www.vdl.lu/</a></li>
                     <li>Phone: <a href="tel:&#43;352%2047961">&#43;352 47961</a></li>
                     <li>Led by: Lydie Polfer</li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="http://data.legilux.public.lu/eli/etat/leg/loi/1988/12/13/n1/jo">Loi communale du 13 décembre 1988</a></li>
                 </ul>
                 
                 <p><a href="https://en.wikipedia.org/wiki/Luxembourg_City">Read more on Wikipedia.</a></p>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,11 +122,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/villedeluxembourg/">villedeluxembourg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Ville.de.Luxembourg">Ville.de.Luxembourg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCoyeReMRqQN-5R8QeAiAZpw">UCoyeReMRqQN-5R8QeAiAZpw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -212,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

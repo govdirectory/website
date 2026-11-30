@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Gagnef Municipality</h1><p lang="en">municipality in Dalarna County, Sweden</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.gagnef.se">www.gagnef.se</a></li>
+                <ul><li>Official website: <a href="https://www.gagnef.se">www.gagnef.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-241-15100">&#43;46-241-15100</a></li>
                     <li>Led by: Fredrik Jarl</li>
                     <li>Main regulatory text: <a href="https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725">Kommunallag (2017:725)</a></li>
@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.gagnef.se/kommun-och-politik/medborgarfoerslag/">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
       <th class="js-sort-none">Platform</th>
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC6aIvdM-EnePzcT6oFt6QiA">UC6aIvdM-EnePzcT6oFt6QiA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

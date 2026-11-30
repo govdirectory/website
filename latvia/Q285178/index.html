@@ -85,8 +85,8 @@
         </div>
         <h1 lang="en">Ministry of Foreign Affairs</h1><p lang="en">Latvian Ministry of Foreign Affairs</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.mfa.gov.lv/">www.mfa.gov.lv/</a></li>
-                    <li>Phone: <span class="text-grey">[missing data]</span></li>
+                <ul><li>Official website: <a href="https://www.mfa.gov.lv/">www.mfa.gov.lv/</a></li>
+                    <li>Phone: <a href="tel:&#43;371%2067016201">&#43;371 67016201</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
@@ -94,9 +94,13 @@
                 <p><a href="https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_%28Latvia%29">Read more on Wikipedia.</a></p>
             </div>
 
-            <div class="center-text action-boxes"></div>
+            <div class="center-text action-boxes"><div>
+                    <a class="btn" href="mailto:pasts@mfa.gov.lv">Send an email</a>
+                </div><div>
+                    <a class="btn" href="https://www.mfa.gov.lv/en/contacts-ministry">Visit contact page</a>
+                </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,11 +130,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/latvian_mfa/">latvian_mfa</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/LatvianMFA">LatvianMFA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC7woKD2X-qI_f5y-okgNUrA">UC7woKD2X-qI_f5y-okgNUrA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -216,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

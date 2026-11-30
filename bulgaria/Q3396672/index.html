@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://mon.bg/en/">mon.bg/en/</a></li>
                     <li>Phone: <a href="tel:&#43;359-2-921-7588">&#43;359-2-921-7588</a></li>
-                    <li>Led by: Krasimir Valchev</li>
+                    <li>Led by: Georgi Valchev</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:priemna@mon.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,11 +120,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mon.gov.bg/">mon.gov.bg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/%d0%9c%d0%b8%d0%bd%d0%b8%d1%81%d1%82%d0%b5%d1%80%d1%81%d1%82%d0%b2%d0%be-%d0%bd%d0%b0-%d0%be%d0%b1%d1%80%d0%b0%d0%b7%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5%d1%82%d0%be-%d0%b8-%d0%bd%d0%b0%d1%83%d0%ba%d0%b0%d1%82%d0%b0-1557953497816581">Министерство-на-образованието-и-науката-1557953497816581</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC5eeF2zmLqXQgV1HGtCkC7A">UC5eeF2zmLqXQgV1HGtCkC7A</a></td>
     </tr>
     </table>
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

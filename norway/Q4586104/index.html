@@ -86,8 +86,8 @@
         </div>
         <h1 lang="en">Kulturtanken – Arts for Young Audiences Norway</h1><p lang="en">Norwegian music organization</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/norway/Q1769421">Ministry of Culture of Norway</a></li><li>Official website: <a href="http://www.kulturtanken.no/">www.kulturtanken.no/</a></li>
-                    <li>Phone: <span class="text-grey">[missing data]</span></li>
+                <ul><li>Parent organization: <a href="/norway/Q1769421">Ministry of Culture of Norway</a></li><li>Official website: <a href="https://www.kulturtanken.no/">www.kulturtanken.no/</a></li>
+                    <li>Phone: <a href="tel:&#43;47-22-02-59-00">&#43;47-22-02-59-00</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
@@ -95,9 +95,13 @@
                 <p><a href="https://en.wikipedia.org/wiki/Concerts_Norway">Read more on Wikipedia.</a></p>
             </div>
 
-            <div class="center-text action-boxes"></div>
+            <div class="center-text action-boxes"><div>
+                    <a class="btn" href="mailto:post@kulturtanken.no">Send an email</a>
+                </div><div>
+                    <a class="btn" href="https://www.kulturtanken.no/om-oss/#kontakt">Visit contact page</a>
+                </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,7 +123,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/kulturtanken/">kulturtanken</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/kulturtanken">kulturtanken</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -201,7 +205,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

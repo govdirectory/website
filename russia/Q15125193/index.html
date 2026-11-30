@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,16 +122,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/minstroyrf/">minstroyrf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/minstroyrf">minstroyrf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC68MTA8Cmj72bMmvkGD5vAQ">UC68MTA8Cmj72bMmvkGD5vAQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/minstroyrfofficial">minstroyrfofficial</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/minstroyrfofficial">minstroyrfofficial</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -207,7 +207,7 @@
   "@type": "GovernmentOrganization",
   "description": "Russian government ministry","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q15125193",
-  "sameAs": ["https://x.com/minstroyRF","https://www.instagram.com/minstroyrf/","https://www.facebook.com/minstroyrf","https://www.youtube.com/channel/UC68MTA8Cmj72bMmvkGD5vAQ","https://vk.com/minstroyrfofficial","https://t.me/s/minstroyrf","https://ok.ru/group/53598208065632","http://wikidata.org/entity/Q15125193"],
+  "sameAs": ["https://x.com/minstroyRF","https://www.instagram.com/minstroyrf/","https://www.facebook.com/minstroyrf","https://www.youtube.com/channel/UC68MTA8Cmj72bMmvkGD5vAQ","https://vk.ru/minstroyrfofficial","https://t.me/s/minstroyrf","https://ok.ru/group/53598208065632","http://wikidata.org/entity/Q15125193"],
   "name": "Ministry of Construction Industry, Housing and Utilities Sector"
 }
 </script>
@@ -216,7 +216,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

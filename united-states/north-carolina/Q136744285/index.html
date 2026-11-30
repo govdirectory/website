@@ -88,7 +88,7 @@
                 <ul><li>Official website: <a href="https://bladennc.govoffice3.com/index.asp?SEC=1B08DD3E-D802-4B15-9D99-CCCA341FAD38&amp;Type=B_BASIC">bladennc.govoffice3.com/index.asp?SEC=1B08DD3E-D802-4B15-9D99-CCCA341FAD38&amp;Type=B_BASIC</a></li>
                     <li>Phone: <a href="tel:&#43;1-910-862-6951">&#43;1-910-862-6951</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="https://www.ncleg.gov/Laws/GeneralStatutes">North Carolina General Statutes</a></li>
                 </ul>
                 
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:elections@bladenco.org">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -187,7 +187,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

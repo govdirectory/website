@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,12 +117,16 @@
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/oikeusmin">oikeusmin</a></td>
     </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
+        <td lang="mul">Instagram</td>
+        <td><a rel="nofollow" href="https://www.instagram.com/oikeusministerio/">oikeusministerio</a></td>
+    </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/oikeusministerio">oikeusministerio</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCxie1H5Lzl5NFsMmAjzs9qQ">UCxie1H5Lzl5NFsMmAjzs9qQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4016">
@@ -199,7 +203,7 @@
   "@type": "GovernmentOrganization",
   "description": "justice ministry of Finland","additionalType": "http://www.wikidata.org/entity/Q10495402",
   "url": "https://www.govdirectory.org/finland/Q4294879",
-  "sameAs": ["https://x.com/oikeusmin","https://www.facebook.com/oikeusministerio","https://www.youtube.com/channel/UCxie1H5Lzl5NFsMmAjzs9qQ","https://www.slideshare.net/oikeusministerio","https://www.linkedin.com/company/ministry-of-justice-oikeusministeri%C3%B6-in-finnish-/","http://wikidata.org/entity/Q4294879"],
+  "sameAs": ["https://x.com/oikeusmin","https://www.instagram.com/oikeusministerio/","https://www.facebook.com/oikeusministerio","https://www.youtube.com/channel/UCxie1H5Lzl5NFsMmAjzs9qQ","https://www.slideshare.net/oikeusministerio","https://www.linkedin.com/company/ministry-of-justice-oikeusministeri%C3%B6-in-finnish-/","http://wikidata.org/entity/Q4294879"],
   "name": "Ministry of Justice"
 }
 </script>
@@ -208,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

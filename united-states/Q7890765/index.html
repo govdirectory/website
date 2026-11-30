@@ -98,7 +98,7 @@
                     <a class="btn" href="https://osce.usmission.gov/contact/">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,16 +120,16 @@
         <td><a rel="nofollow" href="https://x.com/usosce">usosce</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/USOSCE">USOSCE</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC1NIlOjGu_UpvS1Ux1Wfatw">UC1NIlOjGu_UpvS1Ux1Wfatw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/usosce">usosce</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/usosce">usosce</a></td>
     </tr>
     </table>
 
@@ -197,7 +197,7 @@
   "@type": "GovernmentOrganization",
   "description": "United States diplomatic mission","additionalType": "http://www.wikidata.org/entity/Q2360219",
   "url": "https://www.govdirectory.org/united-states/Q7890765",
-  "sameAs": ["https://x.com/usosce","https://www.facebook.com/USOSCE","https://www.youtube.com/channel/UC1NIlOjGu_UpvS1Ux1Wfatw","https://vk.com/usosce","http://wikidata.org/entity/Q7890765"],
+  "sameAs": ["https://x.com/usosce","https://www.facebook.com/USOSCE","https://www.youtube.com/channel/UC1NIlOjGu_UpvS1Ux1Wfatw","https://vk.ru/usosce","http://wikidata.org/entity/Q7890765"],
   "name": "United States Mission to the Organization for Security and Cooperation in Europe"
 }
 </script>
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -92,14 +92,14 @@
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2016-1023">Förordning (2016:1023) med instruktion för Ekonomistyrningsverket</a></li>
                 </ul>
                 
-                <p><a href="https://en.wikipedia.org/wiki/Swedish_Agency_for_Financial_and_Public_Management">Read more on Wikipedia.</a></p>
+                <p><a href="https://en.wikipedia.org/wiki/Agency_for_Financial_and_Public_Management">Read more on Wikipedia.</a></p>
             </div>
 
             <div class="center-text action-boxes"><div>
                     <a class="btn" href="mailto:registrator@statskontoret.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

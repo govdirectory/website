@@ -98,7 +98,7 @@
                     <a class="btn" href="https://china.usembassy-china.org.cn/contact/">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,6 +126,10 @@
     <tr data-wd-prop="http://www.wikidata.org/entity/P3579">
         <td lang="en">Weibo</td>
         <td><a rel="nofollow" href="https://weibo.com/usembassy">usembassy</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P7650">
+        <td lang="en">WeChat</td>
+        <td><a rel="nofollow" href="https://open.weixin.qq.com/qr/code?username=USEmbassyChina">USEmbassyChina</a></td>
     </tr>
     </table>
 
@@ -193,7 +197,7 @@
   "@type": "GovernmentOrganization",
   "description": "building in Beijing, China","additionalType": "http://www.wikidata.org/entity/Q113065939",
   "url": "https://www.govdirectory.org/united-states/Q12057126",
-  "sameAs": ["https://x.com/USA_China_Talk","https://www.flickr.com/people/44740126@N07","https://weibo.com/usembassy","http://wikidata.org/entity/Q12057126"],
+  "sameAs": ["https://x.com/USA_China_Talk","https://www.flickr.com/people/44740126@N07","https://weibo.com/usembassy","https://open.weixin.qq.com/qr/code?username=USEmbassyChina","http://wikidata.org/entity/Q12057126"],
   "name": "Embassy of the United States, Beijing"
 }
 </script>
@@ -202,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -88,7 +88,7 @@
                 <ul><li>Official website: <a href="https://gatescounty.govoffice2.com/index.asp?SEC=969ACD2B-E638-449C-88E1-9883A3F3AB75&amp;Type=B_BASIC">gatescounty.govoffice2.com/index.asp?SEC=969ACD2B-E638-449C-88E1-9883A3F3AB75&amp;Type=B_BASIC</a></li>
                     <li>Phone: <a href="tel:&#43;1-252-357-1780">&#43;1-252-357-1780</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="https://www.ncleg.gov/Laws/GeneralStatutes">North Carolina General Statutes</a></li>
                 </ul>
                 
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:elections@gatescountync.gov">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -187,7 +187,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -98,7 +98,7 @@
                     <a class="btn" href="https://www.va.gov/contact-us/">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -125,7 +125,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=deptvetaffairs.bsky.social">deptvetaffairs.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=deptvetaffairs.bsky.social">deptvetaffairs.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -140,11 +140,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/deptvetaffairs/">deptvetaffairs</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/VeteransAffairs">VeteransAffairs</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCBvOzPLmbzjtpX-Htstp2vw">UCBvOzPLmbzjtpX-Htstp2vw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -225,7 +225,7 @@
   "@type": "GovernmentOrganization",
   "description": "department of the United States government","additionalType": "http://www.wikidata.org/entity/Q910252",
   "url": "https://www.govdirectory.org/united-states/Q592576",
-  "sameAs": ["https://truthsocial.com/@DeptVetAffairs","https://www.threads.com/@deptvetaffairs","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=deptvetaffairs.bsky.social","https://x.com/vacareers","https://x.com/DeptVetAffairs","https://www.instagram.com/deptvetaffairs/","https://www.facebook.com/VeteransAffairs","https://www.youtube.com/channel/UCBvOzPLmbzjtpX-Htstp2vw","https://www.flickr.com/people/44636446@N04","https://www.pinterest.com/deptvetaffairs/","https://www.linkedin.com/company/department-of-veterans-affairs/","http://wikidata.org/entity/Q592576"],
+  "sameAs": ["https://truthsocial.com/@DeptVetAffairs","https://www.threads.com/@deptvetaffairs","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=deptvetaffairs.bsky.social","https://x.com/vacareers","https://x.com/DeptVetAffairs","https://www.instagram.com/deptvetaffairs/","https://www.facebook.com/VeteransAffairs","https://www.youtube.com/channel/UCBvOzPLmbzjtpX-Htstp2vw","https://www.flickr.com/people/44636446@N04","https://www.pinterest.com/deptvetaffairs/","https://www.linkedin.com/company/department-of-veterans-affairs/","http://wikidata.org/entity/Q592576"],
   "name": "United States Department of Veterans Affairs"
 }
 </script>
@@ -234,7 +234,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

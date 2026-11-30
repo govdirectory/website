@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q2611987">Ministry of Health and Social Affairs</a></li><li>Official website: <a href="https://www.mfof.se">www.mfof.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-545-556-80">&#43;46-8-545-556-80</a></li>
-                    <li>Led by: Kristina Svartz</li>
+                    <li>Led by: Per Bergling</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2017-292">Förordning (2017:292) med instruktion för Myndigheten för familjerätt och föräldraskapsstöd</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:info@mfof.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

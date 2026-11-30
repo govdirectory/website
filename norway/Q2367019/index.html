@@ -86,7 +86,7 @@
         </div>
         <h1 lang="en">Statistics Norway</h1><p lang="en">Norway&#39;s principal government institution in charge of statistics and census data</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/norway/Q1769416">Ministry of Finance of Norway</a></li><li>Official website: <a href="https://ssb.no/en">ssb.no/en</a></li>
+                <ul><li>Parent organization: <a href="/norway/Q1769416">Ministry of Finance of Norway</a></li><li>Official website: <a href="https://ssb.no/">ssb.no/</a></li>
                     <li>Phone: <a href="tel:&#43;47-62-88-50-00">&#43;47-62-88-50-00</a></li>
                     <li>Led by: Geir Axelsen</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:ssb@ssb.no">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,7 +121,7 @@
         <td><a rel="nofollow" href="https://x.com/ssbnytt">ssbnytt</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/statistisksentralbyra">statistisksentralbyra</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -203,7 +203,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

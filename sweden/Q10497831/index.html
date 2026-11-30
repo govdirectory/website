@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.formas.se">www.formas.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-775-40-00">&#43;46-8-775-40-00</a></li>
-                    <li>Led by: Ingrid Petersson</li>
+                    <li>Led by: Emma Gretzer</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2009-1024">Förordning (2009:1024) med instruktion för Forskningsrådet för miljö, areella näringar och samhällsbyggande</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@formas.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,11 +121,11 @@
         <td><a rel="nofollow" href="https://x.com/formasforsk">formasforsk</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/forskningsradetformas">forskningsradetformas</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCqclNkIWjkE0JVN9A1HisYw">UCqclNkIWjkE0JVN9A1HisYw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -207,7 +207,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

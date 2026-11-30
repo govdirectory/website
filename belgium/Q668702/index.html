@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Quévy</h1><p lang="en">municipality in Wallonia, Belgium</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.quevy.be">www.quevy.be</a></li>
+                <ul><li>Official website: <a href="https://www.quevy.be/">www.quevy.be/</a></li>
                     <li>Phone: <a href="tel:&#43;32-65-58-64-40">&#43;32-65-58-64-40</a></li>
                     <li>Led by: Florence Lecompte</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:administration@ac-quevy.be">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/communedequevy/">communedequevy</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Commune-de-Qu%c3%a9vy-481943542333568">Commune-de-Quévy-481943542333568</a></td>
     </tr>
     </table>
@@ -198,7 +198,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

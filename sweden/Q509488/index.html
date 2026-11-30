@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Lessebo Municipality</h1><p lang="en">municipality in Kronoberg County, Sweden</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.lessebo.se">www.lessebo.se</a></li>
+                <ul><li>Official website: <a href="https://www.lessebo.se">www.lessebo.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-478-125-00">&#43;46-478-125-00</a></li>
                     <li>Led by: Lars Altgård</li>
                     <li>Main regulatory text: <a href="https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725">Kommunallag (2017:725)</a></li>
@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.lessebo.se/sidor/kommun-och-politik/politik-och-demokrati/dialog-forslag-och-synpunkter.html">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -128,11 +128,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/lessebo.kommun/">lessebo.kommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/lessebokommun">lessebokommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCch6dtDzk4R1m1J3x6NLRDg">UCch6dtDzk4R1m1J3x6NLRDg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -214,7 +214,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

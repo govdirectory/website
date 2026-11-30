@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q2611987">Ministry of Health and Social Affairs</a></li><li>Official website: <a href="https://www.pensionsmyndigheten.se/">www.pensionsmyndigheten.se/</a></li>
                     <li>Phone: <a href="tel:&#43;46-77-177-17-71">&#43;46-77-177-17-71</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Anna Pettersson Westerberg</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2009-1173">Förordning (2009:1173) med instruktion för Pensionsmyndigheten</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@pensionsmyndigheten.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -125,15 +125,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/pensionsmyndigheten/">pensionsmyndigheten</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/fragaompension">fragaompension</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/swedishpensionsagency">swedishpensionsagency</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCSclzZf5Rx_1BXndB3JzIDQ">UCSclzZf5Rx_1BXndB3JzIDQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -215,7 +215,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

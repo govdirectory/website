@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="municipality of Portugal">
+    <meta name="description" content="municipality in Braga District, Portugal">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/portugal/">Portugal</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q551676" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q551676%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Vila Verde</h1><p lang="en">municipality of Portugal</p><div class="header-lower">
+        <h1 lang="en">Vila Verde</h1><p lang="en">municipality in Braga District, Portugal</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.cm-vilaverde.pt/">www.cm-vilaverde.pt/</a></li>
                     <li>Phone: <a href="tel:&#43;351-253-310-500">&#43;351-253-310-500</a></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:geral@cm-vilaverde.pt">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +124,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/municipio.vilaverde/">municipio.vilaverde</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/municipiovilaverde">municipiovilaverde</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCk_YCOEQwMFLM492ay_5KIQ">UCk_YCOEQwMFLM492ay_5KIQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -203,7 +203,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "municipality of Portugal","additionalType": "http://www.wikidata.org/entity/Q13217644",
+  "description": "municipality in Braga District, Portugal","additionalType": "http://www.wikidata.org/entity/Q13217644",
   "url": "https://www.govdirectory.org/portugal/Q551676",
   "sameAs": ["https://x.com/MunicipioVila","https://www.instagram.com/municipio.vilaverde/","https://www.facebook.com/municipiovilaverde","https://www.youtube.com/channel/UCk_YCOEQwMFLM492ay_5KIQ","https://www.flickr.com/people/138240895@N03","https://www.linkedin.com/in/município-de-vila-verde-39734623b/","http://wikidata.org/entity/Q551676"],
   "name": "Vila Verde"
@@ -214,7 +214,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

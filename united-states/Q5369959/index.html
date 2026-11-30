@@ -100,7 +100,7 @@
                     <a class="btn" href="https://ua.usembassy.gov/contact/">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,16 +126,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/usembkyiv/">usembkyiv</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/usdos.ukraine">usdos.ukraine</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UClJNzh9PUPBlpgrjFxGt1-Q">UClJNzh9PUPBlpgrjFxGt1-Q</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/usembassykyiv">usembassykyiv</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/usembassykyiv">usembassykyiv</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
@@ -215,7 +215,7 @@
   "@type": "GovernmentOrganization",
   "description": "the diplomatic mission of the United States in Ukraine","additionalType": "http://www.wikidata.org/entity/Q113065939",
   "url": "https://www.govdirectory.org/united-states/Q5369959",
-  "sameAs": ["https://x.com/USEmbassyKyiv","https://www.instagram.com/usembkyiv/","https://www.facebook.com/usdos.ukraine","https://www.youtube.com/channel/UClJNzh9PUPBlpgrjFxGt1-Q","https://vk.com/usembassykyiv","https://www.flickr.com/people/58993040@N07","https://t.me/s/usembkyiv","https://medium.com/@usembassykyiv","http://wikidata.org/entity/Q5369959"],
+  "sameAs": ["https://x.com/USEmbassyKyiv","https://www.instagram.com/usembkyiv/","https://www.facebook.com/usdos.ukraine","https://www.youtube.com/channel/UClJNzh9PUPBlpgrjFxGt1-Q","https://vk.ru/usembassykyiv","https://www.flickr.com/people/58993040@N07","https://t.me/s/usembkyiv","https://medium.com/@usembassykyiv","http://wikidata.org/entity/Q5369959"],
   "name": "Embassy of the United States, Kyiv"
 }
 </script>
@@ -224,7 +224,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

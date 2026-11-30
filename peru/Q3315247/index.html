@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,16 +118,16 @@
         <td><a rel="nofollow" href="https://x.com/MineduPeru">MineduPeru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/mineduperu">mineduperu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCnZy-XRcW6ggpIVl8zPLx3g">UCnZy-XRcW6ggpIVl8zPLx3g</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
-        <td><a rel="nofollow" href="https://www.flickr.com/people/mineduperu">mineduperu</a></td>
+        <td><a rel="nofollow" href="https://www.flickr.com/people/73553104@N08">73553104@N08</a></td>
     </tr>
     </table>
 
@@ -195,7 +195,7 @@
   "@type": "GovernmentOrganization",
   "description": "Peruvian ministry responsible for education","additionalType": "http://www.wikidata.org/entity/Q6017592",
   "url": "https://www.govdirectory.org/peru/Q3315247",
-  "sameAs": ["https://x.com/MineduPeru","https://www.facebook.com/mineduperu","https://www.youtube.com/channel/UCnZy-XRcW6ggpIVl8zPLx3g","https://www.flickr.com/people/mineduperu","http://wikidata.org/entity/Q3315247"],
+  "sameAs": ["https://x.com/MineduPeru","https://www.facebook.com/mineduperu","https://www.youtube.com/channel/UCnZy-XRcW6ggpIVl8zPLx3g","https://www.flickr.com/people/73553104@N08","http://wikidata.org/entity/Q3315247"],
   "name": "Ministry of Education of Peru"
 }
 </script>
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

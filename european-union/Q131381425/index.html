@@ -86,7 +86,7 @@
         <h1 lang="en">Permanent Mission of the European Union to the World Trade Organization</h1><p lang="en">European Union delegation</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/european-union/Q672941">European External Action Service</a></li><li>Official website: <a href="https://eeas.europa.eu/delegations/world-trade-organization-wto_en">eeas.europa.eu/delegations/world-trade-organization-wto_en</a></li>
-                    <li>Phone: <span class="text-grey">[missing data]</span></li>
+                    <li>Phone: <a href="tel:&#43;41-22-918-22-61">&#43;41-22-918-22-61</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:delegation-geneva-wto@eeas.europa.eu">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -194,7 +194,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

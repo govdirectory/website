@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:commissioner.dmc@presidency.gov.cy">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/commissioner.dmc.cy/">commissioner.dmc.cy</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/%ce%93%cf%81%ce%b1%cf%86%ce%b5%ce%af%ce%bf-%ce%95%cf%80%ce%b9%cf%84%cf%81%cf%8c%cf%80%ce%bf%cf%85-%ce%91%ce%bd%ce%ac%cf%80%cf%84%cf%85%ce%be%ce%b7%cf%82-%ce%9f%cf%81%ce%b5%ce%b9%ce%bd%cf%8e%ce%bd-%ce%9a%ce%bf%ce%b9%ce%bd%ce%bf%cf%84%ce%ae%cf%84%cf%89%ce%bd-61556921229114">Γραφείο-Επιτρόπου-Ανάπτυξης-Ορεινών-Κοινοτήτων-61556921229114</a></td>
     </tr>
     </table>
@@ -198,7 +198,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

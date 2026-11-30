@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:info@mag.linz.at">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
         <td><a rel="nofollow" href="https://x.com/stadtlinz">stadtlinz</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
-        <td lang="en">Instagram</td>
+        <td lang="mul">Instagram</td>
         <td><a rel="nofollow" href="https://www.instagram.com/stadtlinz/">stadtlinz</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
@@ -128,7 +128,7 @@
         <td><a rel="nofollow" href="https://www.facebook.com/stadtlinz">stadtlinz</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCz_-v3_yTZ4TNnB2-DghjpA">UCz_-v3_yTZ4TNnB2-DghjpA</a></td>
     </tr>
     </table>
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

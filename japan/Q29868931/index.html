@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,6 +124,10 @@
     <tr data-wd-prop="http://www.wikidata.org/entity/P6455">
         <td lang="en">Bilibili</td>
         <td><a rel="nofollow" href="https://space.bilibili.com/105491279">105491279</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P7650">
+        <td lang="en">WeChat</td>
+        <td><a rel="nofollow" href="https://open.weixin.qq.com/qr/code?username=japanembassy">japanembassy</a></td>
     </tr>
     </table>
 
@@ -191,7 +195,7 @@
   "@type": "GovernmentOrganization",
   "description": "building in Chaoyang District, China","additionalType": "http://www.wikidata.org/entity/Q3917681",
   "url": "https://www.govdirectory.org/japan/Q29868931",
-  "sameAs": ["https://x.com/Japan_Emb_inCN","https://weibo.com/japanembassy","https://space.bilibili.com/105491279","http://wikidata.org/entity/Q29868931"],
+  "sameAs": ["https://x.com/Japan_Emb_inCN","https://weibo.com/japanembassy","https://space.bilibili.com/105491279","https://open.weixin.qq.com/qr/code?username=japanembassy","http://wikidata.org/entity/Q29868931"],
   "name": "Embassy of Japan, Beijing"
 }
 </script>
@@ -200,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

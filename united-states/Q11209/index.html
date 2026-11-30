@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">United States Department of Defense</h1><p lang="en">executive department of the United States federal government</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://www.war.gov/">www.war.gov/</a></li>
+                <ul><li>Official website: <a href="https://war.gov/">war.gov/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: Pete Hegseth</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,7 +119,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=deptofwar.bsky.social">deptofwar.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=deptofwar.bsky.social">deptofwar.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -130,15 +130,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/deptofwar/">deptofwar</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/DepartmentofWar">DepartmentofWar</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/deptofwar">deptofwar</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCpuofAxlrUAgnu7QEwKQwxw">UCpuofAxlrUAgnu7QEwKQwxw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -219,7 +219,7 @@
   "@type": "GovernmentOrganization",
   "description": "executive department of the United States federal government","additionalType": "http://www.wikidata.org/entity/Q910252",
   "url": "https://www.govdirectory.org/united-states/Q11209",
-  "sameAs": ["https://www.threads.com/@deptofwar","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=deptofwar.bsky.social","https://x.com/DeptofWar","https://www.instagram.com/deptofwar/","https://www.facebook.com/DepartmentofWar","https://github.com/deptofwar","https://www.youtube.com/channel/UCpuofAxlrUAgnu7QEwKQwxw","https://www.flickr.com/people/39955793@N07","https://www.slideshare.net/DepartmentofDefense","https://www.linkedin.com/company/deptofwar/","http://wikidata.org/entity/Q11209"],
+  "sameAs": ["https://www.threads.com/@deptofwar","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=deptofwar.bsky.social","https://x.com/DeptofWar","https://www.instagram.com/deptofwar/","https://www.facebook.com/DepartmentofWar","https://github.com/deptofwar","https://www.youtube.com/channel/UCpuofAxlrUAgnu7QEwKQwxw","https://www.flickr.com/people/39955793@N07","https://www.slideshare.net/DepartmentofDefense","https://www.linkedin.com/company/deptofwar/","http://wikidata.org/entity/Q11209"],
   "name": "United States Department of Defense"
 }
 </script>
@@ -228,7 +228,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

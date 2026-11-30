@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Ministry of Home Affairs</h1><p lang="en">government ministry of India</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://mha.gov.in/">mha.gov.in/</a></li>
+                <ul><li>Official website: <a href="https://%e0%a4%97%e0%a5%83%e0%a4%b9%e0%a4%ae%e0%a4%82%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a4%be%e0%a4%b2%e0%a4%af.%e0%a4%b8%e0%a4%b0%e0%a4%95%e0%a4%be%e0%a4%b0.%e0%a4%ad%e0%a4%be%e0%a4%b0%e0%a4%a4/en">गृहमंत्रालय.सरकार.भारत/en</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: Bandi Sanjay Kumar</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,11 +122,11 @@
         <td><a rel="nofollow" href="https://x.com/PIBHomeAffairs">PIBHomeAffairs</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/HMOfficeIndia">HMOfficeIndia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCpkwJHVIx2Ga3teCtSpO50w">UCpkwJHVIx2Ga3teCtSpO50w</a></td>
     </tr>
     </table>
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

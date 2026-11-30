@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Liège</h1><p lang="en">city of the province of Liège within the region of Wallonia, in Belgium, Europe</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://www.liege.be/">www.liege.be/</a></li>
+                <ul><li>Official website: <a href="https://www.liege.be">www.liege.be</a></li>
                     <li>Phone: <a href="tel:&#43;32-4-221-81-11">&#43;32-4-221-81-11</a></li>
                     <li>Led by: Willy Demeyer</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,11 +122,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ville.liege/">ville.liege</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/liegeville">liegeville</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCF4vsOsOb-6l5HV3tBW9mkA">UCF4vsOsOb-6l5HV3tBW9mkA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4015">
@@ -212,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

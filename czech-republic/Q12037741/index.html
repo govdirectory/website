@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://mzp.gov.cz">mzp.gov.cz</a></li>
                     <li>Phone: <a href="tel:&#43;420-267-121-111">&#43;420-267-121-111</a></li>
-                    <li>Led by: Petr Macinka</li>
+                    <li>Led by: Igor Červený</li>
                     <li>Main regulatory text: <a href="http://ftp.aspi.cz/opispdf/1989/036-1989.pdf">Zákon o opatřeních v soustavě ústředních orgánů státní správy České socialistické republiky, v jejichž čele stojí člen vlády České socialistické republiky</a></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:info@mzp.cz">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -128,7 +128,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ministerstvo_zp/">ministerstvo_zp</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/MinisterstvoZP">MinisterstvoZP</a></td>
     </tr>
     </table>
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

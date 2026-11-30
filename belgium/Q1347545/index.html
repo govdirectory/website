@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -115,11 +115,11 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=lachambrebe.bsky.social">lachambrebe.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=lachambrebe.bsky.social">lachambrebe.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=dekamerbe.bsky.social">dekamerbe.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=dekamerbe.bsky.social">dekamerbe.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -134,15 +134,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/dekamer.lachambre.belgium/">dekamer.lachambre.belgium</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/dekamer.lachambre.be">dekamer.lachambre.be</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC9mZRG_ghRfdfM3m-FoG9sw">UC9mZRG_ghRfdfM3m-FoG9sw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCKptKyNDWnAZ63-3ROTZ9JQ">UCKptKyNDWnAZ63-3ROTZ9JQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -219,7 +219,7 @@
   "@type": "GovernmentOrganization",
   "description": "lower house of the federal parliament of Belgium","additionalType": "http://www.wikidata.org/entity/Q375928",
   "url": "https://www.govdirectory.org/belgium/Q1347545",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=lachambrebe.bsky.social","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=dekamerbe.bsky.social","https://x.com/DeKamerBE","https://x.com/LaChambreBE","https://www.instagram.com/dekamer.lachambre.belgium/","https://www.facebook.com/dekamer.lachambre.be","https://www.youtube.com/channel/UC9mZRG_ghRfdfM3m-FoG9sw","https://www.youtube.com/channel/UCKptKyNDWnAZ63-3ROTZ9JQ","https://www.linkedin.com/company/la-chambre-de-kamer/","https://www.linkedin.com/company/kamervanvolksvertegenwoordigerschambredesreprésentants/","http://wikidata.org/entity/Q1347545"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=lachambrebe.bsky.social","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=dekamerbe.bsky.social","https://x.com/DeKamerBE","https://x.com/LaChambreBE","https://www.instagram.com/dekamer.lachambre.belgium/","https://www.facebook.com/dekamer.lachambre.be","https://www.youtube.com/channel/UC9mZRG_ghRfdfM3m-FoG9sw","https://www.youtube.com/channel/UCKptKyNDWnAZ63-3ROTZ9JQ","https://www.linkedin.com/company/la-chambre-de-kamer/","https://www.linkedin.com/company/kamervanvolksvertegenwoordigerschambredesreprésentants/","http://wikidata.org/entity/Q1347545"],
   "name": "Chamber of Representatives"
 }
 </script>
@@ -228,7 +228,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

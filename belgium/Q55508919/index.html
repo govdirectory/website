@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:info@sciensano.be">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,7 +121,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=sciensano.be">sciensano.be</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=sciensano.be">sciensano.be</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -132,11 +132,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/sciensano/">sciensano</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Sciensano-100093524406290">Sciensano-100093524406290</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCZuyJHF46yNjeuf4btYTqUw">UCZuyJHF46yNjeuf4btYTqUw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -209,7 +209,7 @@
   "@type": "GovernmentOrganization",
   "description": "national public health institute, animal health and food security agency of Belgium","additionalType": "http://www.wikidata.org/entity/Q2288140",
   "url": "https://www.govdirectory.org/belgium/Q55508919",
-  "sameAs": ["https://www.threads.com/@sciensano","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=sciensano.be","https://x.com/Sciensano","https://www.instagram.com/sciensano/","https://www.facebook.com/Sciensano-100093524406290","https://www.youtube.com/channel/UCZuyJHF46yNjeuf4btYTqUw","https://www.linkedin.com/company/sciensano/","http://wikidata.org/entity/Q55508919"],
+  "sameAs": ["https://www.threads.com/@sciensano","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=sciensano.be","https://x.com/Sciensano","https://www.instagram.com/sciensano/","https://www.facebook.com/Sciensano-100093524406290","https://www.youtube.com/channel/UCZuyJHF46yNjeuf4btYTqUw","https://www.linkedin.com/company/sciensano/","http://wikidata.org/entity/Q55508919"],
   "name": "Sciensano"
 }
 </script>
@@ -218,7 +218,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

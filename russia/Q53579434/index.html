@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,7 +118,7 @@
         <td><a rel="nofollow" href="https://rutube.ru/channel/23626410/">23626410</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P14092">
-        <td lang="en">Max</td>
+        <td lang="mul">Max</td>
         <td><a rel="nofollow" href="https://max.ru/minobrnauki">minobrnauki</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
@@ -126,16 +126,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/minobrnauki_russia/">minobrnauki_russia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/minobrnaukigov">minobrnaukigov</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCtKQPCIdo9bDaSAw9y8A69Q">UCtKQPCIdo9bDaSAw9y8A69Q</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/minobrnauki">minobrnauki</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/minobrnauki">minobrnauki</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -211,7 +211,7 @@
   "@type": "GovernmentOrganization",
   "description": "federal ministry of Russia","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q53579434",
-  "sameAs": ["https://rutube.ru/channel/23626410/","https://max.ru/minobrnauki","https://www.instagram.com/minobrnauki_russia/","https://www.facebook.com/minobrnaukigov","https://www.youtube.com/channel/UCtKQPCIdo9bDaSAw9y8A69Q","https://vk.com/minobrnauki","https://t.me/s/minobrnaukiofficial","https://ok.ru/group/63697153490997","http://wikidata.org/entity/Q53579434"],
+  "sameAs": ["https://rutube.ru/channel/23626410/","https://max.ru/minobrnauki","https://www.instagram.com/minobrnauki_russia/","https://www.facebook.com/minobrnaukigov","https://www.youtube.com/channel/UCtKQPCIdo9bDaSAw9y8A69Q","https://vk.ru/minobrnauki","https://t.me/s/minobrnaukiofficial","https://ok.ru/group/63697153490997","http://wikidata.org/entity/Q53579434"],
   "name": "Ministry of Science and Higher Education"
 }
 </script>
@@ -220,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

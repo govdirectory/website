@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,7 +118,7 @@
         <td><a rel="nofollow" href="https://rutube.ru/channel/23350159/">23350159</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P14092">
-        <td lang="en">Max</td>
+        <td lang="mul">Max</td>
         <td><a rel="nofollow" href="https://max.ru/mvd">mvd</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
@@ -130,16 +130,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mvd.russia/">mvd.russia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/mvd.official">mvd.official</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCly3XBp22q26Yvy8MSd_bow">UCly3XBp22q26Yvy8MSd_bow</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/mvd">mvd</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/mvd">mvd</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -215,7 +215,7 @@
   "@type": "GovernmentOrganization",
   "description": "Russian Federation agency","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q1192838",
-  "sameAs": ["https://rutube.ru/channel/23350159/","https://max.ru/mvd","https://x.com/mvd_official","https://www.instagram.com/mvd.russia/","https://www.facebook.com/mvd.official","https://www.youtube.com/channel/UCly3XBp22q26Yvy8MSd_bow","https://vk.com/mvd","https://t.me/s/mediamvd","https://ok.ru/mvd","http://wikidata.org/entity/Q1192838"],
+  "sameAs": ["https://rutube.ru/channel/23350159/","https://max.ru/mvd","https://x.com/mvd_official","https://www.instagram.com/mvd.russia/","https://www.facebook.com/mvd.official","https://www.youtube.com/channel/UCly3XBp22q26Yvy8MSd_bow","https://vk.ru/mvd","https://t.me/s/mediamvd","https://ok.ru/mvd","http://wikidata.org/entity/Q1192838"],
   "name": "Ministry of Internal Affairs of the Russian Federation"
 }
 </script>
@@ -224,7 +224,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

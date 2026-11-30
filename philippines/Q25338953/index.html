@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="Philippine government agency">
+    <meta name="description" content="executive department of the Philippines">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/philippines/">Philippines</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q25338953" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q25338953%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Department of Information and Communications Technology</h1><p lang="en">Philippine government agency</p><div class="header-lower">
+        <h1 lang="en">Department of Information and Communications Technology</h1><p lang="en">executive department of the Philippines</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://dict.gov.ph/">dict.gov.ph/</a></li>
                     <li>Phone: <a href="tel:&#43;63-8-920-0101">&#43;63-8-920-0101</a></li>
@@ -100,7 +100,7 @@
                     <a class="btn" href="https://www.foi.gov.ph/agencies/dict/">Make a freedom of information request</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,11 +126,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/dictgovph/">dictgovph</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/DICTgovph">DICTgovph</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCzN1OUfAcsOl4tzxPtQ0Jxg">UCzN1OUfAcsOl4tzxPtQ0Jxg</a></td>
     </tr>
     </table>
@@ -197,7 +197,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "Philippine government agency","additionalType": "http://www.wikidata.org/entity/Q111188397",
+  "description": "executive department of the Philippines","additionalType": "http://www.wikidata.org/entity/Q111188397",
   "url": "https://www.govdirectory.org/philippines/Q25338953",
   "sameAs": ["https://x.com/DICTgovph","https://www.instagram.com/dictgovph/","https://www.facebook.com/DICTgovph","https://www.youtube.com/channel/UCzN1OUfAcsOl4tzxPtQ0Jxg","http://wikidata.org/entity/Q25338953"],
   "name": "Department of Information and Communications Technology"
@@ -208,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

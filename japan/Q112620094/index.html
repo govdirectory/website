@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,7 +119,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/japanemb_turkmenistan">japanemb_turkmenistan</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/japanemb_turkmenistan">japanemb_turkmenistan</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
@@ -191,7 +191,7 @@
   "@type": "GovernmentOrganization",
   "description": "","additionalType": "http://www.wikidata.org/entity/Q3917681",
   "url": "https://www.govdirectory.org/japan/Q112620094",
-  "sameAs": ["https://www.instagram.com/jpn_emb_tkm/","https://vk.com/japanemb_turkmenistan","https://www.flickr.com/people/144339600@N08","http://wikidata.org/entity/Q112620094"],
+  "sameAs": ["https://www.instagram.com/jpn_emb_tkm/","https://vk.ru/japanemb_turkmenistan","https://www.flickr.com/people/144339600@N08","http://wikidata.org/entity/Q112620094"],
   "name": "embassy of Japan in Turkmenistan"
 }
 </script>
@@ -200,7 +200,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

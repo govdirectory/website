@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:Postmaster-VBS@gs-vbs.admin.ch">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,12 +119,8 @@
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/vbs_ddps">vbs_ddps</a></td>
     </tr>
-    <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
-        <td lang="mul">Instagram</td>
-        <td><a rel="nofollow" href="https://www.instagram.com/viola.amherd/">viola.amherd</a></td>
-    </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCEtPUUViB4DH1XeepskfLqw">UCEtPUUViB4DH1XeepskfLqw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -197,7 +193,7 @@
   "@type": "GovernmentOrganization",
   "description": "one of seven Departments of the Swiss Federal Council","additionalType": "http://www.wikidata.org/entity/Q113015553",
   "url": "https://www.govdirectory.org/switzerland/Q667135",
-  "sameAs": ["https://x.com/vbs_ddps","https://www.instagram.com/viola.amherd/","https://www.youtube.com/channel/UCEtPUUViB4DH1XeepskfLqw","https://www.linkedin.com/company/federal-department-of-defence-civil-protection-and-sports/","http://wikidata.org/entity/Q667135"],
+  "sameAs": ["https://x.com/vbs_ddps","https://www.youtube.com/channel/UCEtPUUViB4DH1XeepskfLqw","https://www.linkedin.com/company/federal-department-of-defence-civil-protection-and-sports/","http://wikidata.org/entity/Q667135"],
   "name": "Federal Department of Defence, Civil Protection and Sports"
 }
 </script>
@@ -206,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -86,9 +86,9 @@
         </div>
         <h1 lang="en">Swedish Commission on Security and Integrity Protection</h1><p lang="en">Swedish government agency tasked with strengthening and protecting personal integrity within law enforcement activities</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/sweden/Q2612011">Ministry of Justice</a></li><li>Official website: <a href="https://www.sakint.se">www.sakint.se</a></li>
+                <ul><li>Parent organization: <a href="/sweden/Q2612011">Ministry of Justice</a></li><li>Official website: <a href="https://www.msi.se">www.msi.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-10-617-98-00">&#43;46-10-617-98-00</a></li>
-                    <li>Led by: Gunnel Lindberg</li>
+                    <li>Led by: Catharina Espmark</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-1141">Förordning (2007:1141) med instruktion för Säkerhets- och integritetsskyddsnämnden</a></li>
                 </ul>
                 
@@ -96,10 +96,10 @@
             </div>
 
             <div class="center-text action-boxes"><div>
-                    <a class="btn" href="mailto:sakint@sakint.se">Send an email</a>
+                    <a class="btn" href="mailto:registrator@msi.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -188,7 +188,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

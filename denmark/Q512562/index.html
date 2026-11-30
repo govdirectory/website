@@ -98,7 +98,7 @@
                     <a class="btn" href="https://borgerforslag.valgservice.dk/hvidovre-kommune">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,7 +117,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=hvidovre.dk">hvidovre.dk</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=hvidovre.dk">hvidovre.dk</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -193,7 +193,7 @@
   "@type": "GovernmentOrganization",
   "description": "municipality of Denmark","additionalType": "http://www.wikidata.org/entity/Q2177636",
   "url": "https://www.govdirectory.org/denmark/Q512562",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=hvidovre.dk","https://x.com/HvidovreKommune","https://www.linkedin.com/company/hvidovre-kommune/","http://wikidata.org/entity/Q512562"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=hvidovre.dk","https://x.com/HvidovreKommune","https://www.linkedin.com/company/hvidovre-kommune/","http://wikidata.org/entity/Q512562"],
   "name": "Hvidovre Municipality"
 }
 </script>
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

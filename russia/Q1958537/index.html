@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,16 +126,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mintransrussia/">mintransrussia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/MintransRussia">MintransRussia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCeGmehbH4fPcKVxUFVtf3Cw">UCeGmehbH4fPcKVxUFVtf3Cw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/mintransrussia">mintransrussia</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/mintransrussia">mintransrussia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -211,7 +211,7 @@
   "@type": "GovernmentOrganization",
   "description": "organization","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q1958537",
-  "sameAs": ["https://rutube.ru/channel/25547751/","https://x.com/mintransrf","https://www.instagram.com/mintransrussia/","https://www.facebook.com/MintransRussia","https://www.youtube.com/channel/UCeGmehbH4fPcKVxUFVtf3Cw","https://vk.com/mintransrussia","https://t.me/s/Mintrans_Russia","https://ok.ru/mintransrussia","http://wikidata.org/entity/Q1958537"],
+  "sameAs": ["https://rutube.ru/channel/25547751/","https://x.com/mintransrf","https://www.instagram.com/mintransrussia/","https://www.facebook.com/MintransRussia","https://www.youtube.com/channel/UCeGmehbH4fPcKVxUFVtf3Cw","https://vk.ru/mintransrussia","https://t.me/s/Mintrans_Russia","https://ok.ru/mintransrussia","http://wikidata.org/entity/Q1958537"],
   "name": "Ministry of Transport of the Russian Federation"
 }
 </script>
@@ -220,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="town in Czechia">
+    <meta name="description" content="town in the Czech Republic">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/czech-republic/">Czech Republic</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q849439" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q849439%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Kopřivnice</h1><p lang="en">town in Czechia</p><div class="header-lower">
+        <h1 lang="en">Kopřivnice</h1><p lang="en">town in the Czech Republic</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.koprivnice.cz">www.koprivnice.cz</a></li>
                     <li>Phone: <a href="tel:&#43;420-556-879-411">&#43;420-556-879-411</a></li>
@@ -100,7 +100,7 @@
                     <a class="btn" href="https://www.koprivnice.cz/kontakt/os-10/p1=7539">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,7 +122,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mestokoprivnice/">mestokoprivnice</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/M.Koprivnice">M.Koprivnice</a></td>
     </tr>
     </table>
@@ -189,7 +189,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "town in Czechia","additionalType": "http://www.wikidata.org/entity/Q7819319",
+  "description": "town in the Czech Republic","additionalType": "http://www.wikidata.org/entity/Q7819319",
   "url": "https://www.govdirectory.org/czech-republic/Q849439",
   "sameAs": ["https://www.instagram.com/mestokoprivnice/","https://www.facebook.com/M.Koprivnice","http://wikidata.org/entity/Q849439"],
   "name": "Kopřivnice"
@@ -200,7 +200,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

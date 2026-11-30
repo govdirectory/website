@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -115,7 +115,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=departmentofenergy.bsky.social">departmentofenergy.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=departmentofenergy.bsky.social">departmentofenergy.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -130,15 +130,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/energy/">energy</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/energygov">energygov</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC_rhpi0lBeD1U-6nD2zvlBA">UC_rhpi0lBeD1U-6nD2zvlBA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC7EGgnYFEIOaAa47ZBpninw">UC7EGgnYFEIOaAa47ZBpninw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -211,7 +211,7 @@
   "@type": "GovernmentOrganization",
   "description": "cabinet-level department of the United States government","additionalType": "http://www.wikidata.org/entity/Q910252",
   "url": "https://www.govdirectory.org/united-states/Q217810",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=departmentofenergy.bsky.social","https://x.com/ENERGY","https://x.com/energy","https://www.instagram.com/energy/","https://www.facebook.com/energygov","https://www.youtube.com/channel/UC_rhpi0lBeD1U-6nD2zvlBA","https://www.youtube.com/channel/UC7EGgnYFEIOaAa47ZBpninw","https://www.linkedin.com/company/u-s--department-of-energy/","http://wikidata.org/entity/Q217810"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=departmentofenergy.bsky.social","https://x.com/ENERGY","https://x.com/energy","https://www.instagram.com/energy/","https://www.facebook.com/energygov","https://www.youtube.com/channel/UC_rhpi0lBeD1U-6nD2zvlBA","https://www.youtube.com/channel/UC7EGgnYFEIOaAa47ZBpninw","https://www.linkedin.com/company/u-s--department-of-energy/","http://wikidata.org/entity/Q217810"],
   "name": "United States Department of Energy"
 }
 </script>
@@ -220,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

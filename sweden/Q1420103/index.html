@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@nrm.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -125,16 +125,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/naturhistoriska/">naturhistoriska</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/naturhistoriskariksmuseet">naturhistoriskariksmuseet</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCJ7-0_cR9HiA9iX8n3kugcg">UCJ7-0_cR9HiA9iX8n3kugcg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2984">
-        <td lang="mul">Snapchat</td>
-        <td><a rel="nofollow" href="https://www.snapchat.com/add/nrm_sthlm">nrm_sthlm</a></td>
+        <td lang="en">Snapchat</td>
+        <td><a rel="nofollow" href="https://www.snapchat.com/@nrm_sthlm">nrm_sthlm</a></td>
     </tr>
     </table>
 
@@ -202,7 +202,7 @@
   "@type": "GovernmentOrganization",
   "description": "museum in Stockholm, Sweden","additionalType": "http://www.wikidata.org/entity/Q68295960",
   "url": "https://www.govdirectory.org/sweden/Q1420103",
-  "sameAs": ["https://x.com/naturhistoriska","https://www.instagram.com/naturhistoriska/","https://www.facebook.com/naturhistoriskariksmuseet","https://www.youtube.com/channel/UCJ7-0_cR9HiA9iX8n3kugcg","https://www.snapchat.com/add/nrm_sthlm","http://wikidata.org/entity/Q1420103"],
+  "sameAs": ["https://x.com/naturhistoriska","https://www.instagram.com/naturhistoriska/","https://www.facebook.com/naturhistoriskariksmuseet","https://www.youtube.com/channel/UCJ7-0_cR9HiA9iX8n3kugcg","https://www.snapchat.com/@nrm_sthlm","http://wikidata.org/entity/Q1420103"],
   "name": "Swedish Museum of Natural History"
 }
 </script>
@@ -211,7 +211,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

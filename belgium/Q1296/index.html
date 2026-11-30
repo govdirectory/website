@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:gentinfo@stad.gent">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -115,7 +115,11 @@
     <tr>
       <th class="js-sort-none">Platform</th>
       <th class="js-sort-none">Account</th>
-    </tr><tr data-wd-prop="http://www.wikidata.org/entity/P2002">
+    </tr><tr data-wd-prop="http://www.wikidata.org/entity/P11892">
+        <td lang="en">Threads</td>
+        <td><a rel="nofollow" href="https://www.threads.com/@stadgent">stadgent</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/stadgent">stadgent</a></td>
     </tr>
@@ -124,20 +128,24 @@
         <td><a rel="nofollow" href="https://www.instagram.com/stadgent/">stadgent</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/stadsbestuurgent">stadsbestuurgent</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/StadGent">StadGent</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCmJLf8SFG0D0GTd6LSSTQLw">UCmJLf8SFG0D0GTd6LSSTQLw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
         <td lang="en">LinkedIn</td>
         <td><a rel="nofollow" href="https://www.linkedin.com/company/stad-gent/">stad-gent</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P7085">
+        <td lang="en">TikTok</td>
+        <td><a rel="nofollow" href="https://www.tiktok.com/@stad_gent">stad_gent</a></td>
     </tr>
     </table>
 
@@ -205,7 +213,7 @@
   "@type": "GovernmentOrganization",
   "description": "city in the province of East Flanders, Belgium","additionalType": "http://www.wikidata.org/entity/Q493522",
   "url": "https://www.govdirectory.org/belgium/Q1296",
-  "sameAs": ["https://x.com/stadgent","https://www.instagram.com/stadgent/","https://www.facebook.com/stadsbestuurgent","https://github.com/StadGent","https://www.youtube.com/channel/UCmJLf8SFG0D0GTd6LSSTQLw","https://www.linkedin.com/company/stad-gent/","http://wikidata.org/entity/Q1296"],
+  "sameAs": ["https://www.threads.com/@stadgent","https://x.com/stadgent","https://www.instagram.com/stadgent/","https://www.facebook.com/stadsbestuurgent","https://github.com/StadGent","https://www.youtube.com/channel/UCmJLf8SFG0D0GTd6LSSTQLw","https://www.linkedin.com/company/stad-gent/","https://www.tiktok.com/@stad_gent","http://wikidata.org/entity/Q1296"],
   "name": "Ghent"
 }
 </script>
@@ -214,7 +222,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

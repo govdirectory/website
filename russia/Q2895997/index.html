@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,16 +122,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/minsport_rf/">minsport_rf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/minsportrf">minsportrf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCaodrLPgAsd2UrWpyKFVNNw">UCaodrLPgAsd2UrWpyKFVNNw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/minsportrf">minsportrf</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/minsportrf">minsportrf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -211,7 +211,7 @@
   "@type": "GovernmentOrganization",
   "description": "Federal executive body in Russia","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q2895997",
-  "sameAs": ["https://rutube.ru/channel/23645808/","https://www.instagram.com/minsport_rf/","https://www.facebook.com/minsportrf","https://www.youtube.com/channel/UCaodrLPgAsd2UrWpyKFVNNw","https://vk.com/minsportrf","https://t.me/s/Minsport_news","https://t.me/s/minsport_russia","https://ok.ru/group/68856608981036","http://wikidata.org/entity/Q2895997"],
+  "sameAs": ["https://rutube.ru/channel/23645808/","https://www.instagram.com/minsport_rf/","https://www.facebook.com/minsportrf","https://www.youtube.com/channel/UCaodrLPgAsd2UrWpyKFVNNw","https://vk.ru/minsportrf","https://t.me/s/Minsport_news","https://t.me/s/minsport_russia","https://ok.ru/group/68856608981036","http://wikidata.org/entity/Q2895997"],
   "name": "Russian Federation Ministry of Sport"
 }
 </script>
@@ -220,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

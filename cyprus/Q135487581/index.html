@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,11 +118,11 @@
         <td><a rel="nofollow" href="https://x.com/Audit_Office_Cy">Audit_Office_Cy</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/%ce%95%ce%bb%ce%b5%ce%b3%ce%ba%cf%84%ce%b9%ce%ba%ce%ae-%ce%a5%cf%80%ce%b7%cf%81%ce%b5%cf%83%ce%af%ce%b1-%ce%9a%cf%85%cf%80%cf%81%ce%b9%ce%b1%ce%ba%ce%ae%cf%82-%ce%94%ce%b7%ce%bc%ce%bf%ce%ba%cf%81%ce%b1%cf%84%ce%af%ce%b1%cf%82-Cyprus-Supreme-Audit-Institution-100067240029603">Ελεγκτική-Υπηρεσία-Κυπριακής-Δημοκρατίας-Cyprus-Supreme-Audit-Institution-100067240029603</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCqr_wECQ7vPDkTxfE9RHN3w">UCqr_wECQ7vPDkTxfE9RHN3w</a></td>
     </tr>
     </table>
@@ -200,7 +200,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

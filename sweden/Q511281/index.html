@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.gotene.se/kommunochpolitik/politiskorganisation/medborgarforslag.709.html">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,7 +121,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=gotenekommun.bsky.social">gotenekommun.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=gotenekommun.bsky.social">gotenekommun.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -132,11 +132,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/gotenekommun/">gotenekommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/gotene">gotene</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCedDomTwbkgKq5y39VmXPWg">UCedDomTwbkgKq5y39VmXPWg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -213,7 +213,7 @@
   "@type": "GovernmentOrganization",
   "description": "municipality in Västra Götaland County, Sweden","additionalType": "http://www.wikidata.org/entity/Q127448",
   "url": "https://www.govdirectory.org/sweden/Q511281",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=gotenekommun.bsky.social","https://x.com/gotenekommun","https://www.instagram.com/gotenekommun/","https://www.facebook.com/gotene","https://www.youtube.com/channel/UCedDomTwbkgKq5y39VmXPWg","https://www.flickr.com/people/51424470@N02","https://www.linkedin.com/company/gotenekommun/","http://wikidata.org/entity/Q511281"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=gotenekommun.bsky.social","https://x.com/gotenekommun","https://www.instagram.com/gotenekommun/","https://www.facebook.com/gotene","https://www.youtube.com/channel/UCedDomTwbkgKq5y39VmXPWg","https://www.flickr.com/people/51424470@N02","https://www.linkedin.com/company/gotenekommun/","http://wikidata.org/entity/Q511281"],
   "name": "Götene Municipality"
 }
 </script>
@@ -222,7 +222,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -85,9 +85,9 @@
         </div>
         <h1 lang="en">Ministry of Infrastructure and Water Management</h1><p lang="en">Dutch ministry</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.government.nl/ministries/ienm">www.government.nl/ministries/ienm</a></li>
+                <ul><li>Official website: <a href="https://www.government.nl/ministries/ministry-of-infrastructure-and-water-management">www.government.nl/ministries/ministry-of-infrastructure-and-water-management</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
-                    <li>Led by: Robert Tieman</li>
+                    <li>Led by: Vincent Karremans</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,11 +122,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mooinederland/">mooinederland</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/MinisterieIenW">MinisterieIenW</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCabkFgVd5RXUTWuffoaUTRA">UCabkFgVd5RXUTWuffoaUTRA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4033">
@@ -212,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

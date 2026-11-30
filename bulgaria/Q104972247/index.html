@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="Bulgarian Ministry of Finance">
+    <meta name="description" content="Bulgarian ministry of Finance">
 
     <noscript>
         <style>
@@ -83,11 +83,11 @@
             <a class="btn rounded" href="/bulgaria/">Bulgaria</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q104972247" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q104972247%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Ministry of Finance</h1><p lang="en">Bulgarian Ministry of Finance</p><div class="header-lower">
+        <h1 lang="en">Ministry of Finance</h1><p lang="en">Bulgarian ministry of Finance</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.minfin.bg/en/2">www.minfin.bg/en/2</a></li>
                     <li>Phone: <a href="tel:&#43;359-2-985-91">&#43;359-2-985-91</a></li>
-                    <li>Led by: Temenuzhka Petkova</li>
+                    <li>Led by: Galab Donev</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:feedback@minfin.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,11 +120,11 @@
         <td><a rel="nofollow" href="https://x.com/minfinbg">minfinbg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/minfin.bg">minfin.bg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCY4UaEztOiMP6vPpGiiOchw">UCY4UaEztOiMP6vPpGiiOchw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -195,7 +195,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "Bulgarian Ministry of Finance","additionalType": "http://www.wikidata.org/entity/Q136069342",
+  "description": "Bulgarian ministry of Finance","additionalType": "http://www.wikidata.org/entity/Q136069342",
   "url": "https://www.govdirectory.org/bulgaria/Q104972247",
   "sameAs": ["https://x.com/minfinbg","https://www.facebook.com/minfin.bg","https://www.youtube.com/channel/UCY4UaEztOiMP6vPpGiiOchw","https://www.linkedin.com/company/министерство-на-финансите/","http://wikidata.org/entity/Q104972247"],
   "name": "Ministry of Finance"
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

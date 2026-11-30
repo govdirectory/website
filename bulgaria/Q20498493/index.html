@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:delovodstvo@customs.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,11 +120,11 @@
         <td><a rel="nofollow" href="https://x.com/CustomsBulgaria">CustomsBulgaria</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/%d0%90%d0%b3%d0%b5%d0%bd%d1%86%d0%b8%d1%8f-%d0%9c%d0%b8%d1%82%d0%bd%d0%b8%d1%86%d0%b8-61565152469279">Агенция-Митници-61565152469279</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC8B3-MaS7Od2gYfdPvdmf5Q">UC8B3-MaS7Od2gYfdPvdmf5Q</a></td>
     </tr>
     </table>
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

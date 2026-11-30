@@ -87,9 +87,9 @@
         <h1 lang="sv">Fjärde AP-fonden</h1><div class="header-lower">
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q1774229">Ministry of Finance of Sweden</a></li><li>Official website: <a href="https://www.ap4.se">www.ap4.se</a></li>
-                    <li>Phone: <span class="text-grey">[missing data]</span></li>
+                    <li>Phone: <a href="tel:&#43;46-8-7877500">&#43;46-8-7877500</a></li>
                     <li>Led by: Niklas Ekvall</li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2000-192">Lag (2000:192) om allmänna pensionsfonder (AP-fonder)</a></li>
                 </ul>
                 
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:info@ap4.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

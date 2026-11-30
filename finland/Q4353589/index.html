@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,12 +122,12 @@
         <td><a rel="nofollow" href="https://www.instagram.com/finlandinmoscow/">finlandinmoscow</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/FinnishEmbassyMoscow">FinnishEmbassyMoscow</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/finlandinmoscow">finlandinmoscow</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/finlandinmoscow">finlandinmoscow</a></td>
     </tr>
     </table>
 
@@ -195,7 +195,7 @@
   "@type": "GovernmentOrganization",
   "description": "embassy in Khamovniki District, Russia","additionalType": "http://www.wikidata.org/entity/Q3917681",
   "url": "https://www.govdirectory.org/finland/Q4353589",
-  "sameAs": ["https://x.com/EmbFinMoscow","https://www.instagram.com/finlandinmoscow/","https://www.facebook.com/FinnishEmbassyMoscow","https://vk.com/finlandinmoscow","http://wikidata.org/entity/Q4353589"],
+  "sameAs": ["https://x.com/EmbFinMoscow","https://www.instagram.com/finlandinmoscow/","https://www.facebook.com/FinnishEmbassyMoscow","https://vk.ru/finlandinmoscow","http://wikidata.org/entity/Q4353589"],
   "name": "Embassy of Finland, Moscow"
 }
 </script>
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

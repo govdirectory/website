@@ -86,8 +86,8 @@
         </div>
         <h1 lang="en">The Ethics Review Appeals Board</h1><p lang="en">Swedish government agency</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/sweden/Q4294535">Ministry of Education and Research</a></li><li>Official website: <a href="https://www.epn.se">www.epn.se</a></li>
-                    <li>Phone: <a href="tel:&#43;46-8-546-776-10">&#43;46-8-546-776-10</a></li>
+                <ul><li>Parent organization: <a href="/sweden/Q4294535">Ministry of Education and Research</a></li><li>Official website: <a href="https://www.onep.se/">www.onep.se/</a></li>
+                    <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: Eva Lindeblad</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-1068">Förordning (2007:1068) med instruktion för Överklagandenämnden för etikprövning</a></li>
                 </ul>
@@ -96,10 +96,10 @@
             </div>
 
             <div class="center-text action-boxes"><div>
-                    <a class="btn" href="mailto:kansli@cepn.se">Send an email</a>
+                    <a class="btn" href="mailto:kansli@onep.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -188,7 +188,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

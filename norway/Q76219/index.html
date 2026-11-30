@@ -86,7 +86,7 @@
         </div>
         <h1 lang="en">Norwegian Safety Investigation Authority</h1><p lang="en">accident investigation board of the Norwegian government for military, air, ground, and sea sectors</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/norway/Q1769674">Ministry of Transport and Communications</a></li><li>Official website: <a href="https://havarikommisjonen.no/Home">havarikommisjonen.no/Home</a></li>
+                <ul><li>Parent organization: <a href="/norway/Q1769674">Ministry of Transport and Communications</a></li><li>Official website: <a href="https://havarikommisjonen.no/Forside">havarikommisjonen.no/Forside</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -97,7 +97,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -186,7 +186,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">De Ronde Venen</h1><p lang="en">municipality in the Netherlands</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.derondevenen.nl/">www.derondevenen.nl/</a></li>
+                <ul><li>Official website: <a href="https://www.derondevenen.nl/">www.derondevenen.nl/</a></li>
                     <li>Phone: <a href="tel:&#43;31297291616">&#43;31297291616</a></li>
                     <li>Led by: Rosan Kocken</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:gemeente@derondevenen.nl">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +124,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/gemeentedrv/">gemeentedrv</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/derondevenen">derondevenen</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCOL1APSPeSqhTmVAxavA4uA">UCOL1APSPeSqhTmVAxavA4uA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -210,7 +210,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

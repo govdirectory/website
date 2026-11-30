@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.dswd.gov.ph">www.dswd.gov.ph</a></li>
                     <li>Phone: <a href="tel:&#43;63-2-931-8101">&#43;63-2-931-8101</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Rexlon Gatchalian</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:inquiry@dswd.gov.ph">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +124,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/dswdstratmgt/">dswdstratmgt</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/dswdserves">dswdserves</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC5wD5aTt-1BE6MESJ5E7seA">UC5wD5aTt-1BE6MESJ5E7seA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P7085">
@@ -210,7 +210,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -100,7 +100,7 @@
                     <a class="btn" href="https://dec.ny.gov/news/foil">Make a freedom of information request</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -123,7 +123,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=dec.ny.gov">dec.ny.gov</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=dec.ny.gov">dec.ny.gov</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -134,11 +134,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/nysdec/">nysdec</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/NYSDEC">NYSDEC</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC6xirBOO47IWtU_ZZDT702w">UC6xirBOO47IWtU_ZZDT702w</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -215,7 +215,7 @@
   "@type": "GovernmentOrganization",
   "description": "New York&#39;s state-level environmental regulator","additionalType": "http://www.wikidata.org/entity/Q134016126",
   "url": "https://www.govdirectory.org/united-states/Q3339061",
-  "sameAs": ["https://www.threads.com/@nysdec","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=dec.ny.gov","https://x.com/NYSDEC","https://www.instagram.com/nysdec/","https://www.facebook.com/NYSDEC","https://www.youtube.com/channel/UC6xirBOO47IWtU_ZZDT702w","https://www.flickr.com/people/96135455@N08","https://www.linkedin.com/company/nys-department-of-environmental-conservation/","http://wikidata.org/entity/Q3339061"],
+  "sameAs": ["https://www.threads.com/@nysdec","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=dec.ny.gov","https://x.com/NYSDEC","https://www.instagram.com/nysdec/","https://www.facebook.com/NYSDEC","https://www.youtube.com/channel/UC6xirBOO47IWtU_ZZDT702w","https://www.flickr.com/people/96135455@N08","https://www.linkedin.com/company/nys-department-of-environmental-conservation/","http://wikidata.org/entity/Q3339061"],
   "name": "New York State Department of Environmental Conservation"
 }
 </script>
@@ -224,7 +224,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

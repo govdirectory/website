@@ -86,7 +86,7 @@
         <h1 lang="en">National Social Security Institute</h1><p lang="en">public institution in Bulgaria which guarantees the right of citizens to pensions and benefits</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.nssi.bg/">www.nssi.bg/</a></li>
-                    <li>Phone: <a href="tel:&#43;359-2-902-0506">&#43;359-2-902-0506</a></li>
+                    <li>Phone: <a href="tel:&#43;359-700-14-802">&#43;359-700-14-802</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:noi@nssi.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -187,7 +187,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

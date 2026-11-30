@@ -98,7 +98,7 @@
                     <a class="btn" href="https://www.europol.europa.eu/contact-us">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,7 +117,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=europol.europa.eu">europol.europa.eu</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=europol.europa.eu">europol.europa.eu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -128,11 +128,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/europol.eu/">europol.eu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/europol">europol</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCdlTT3Brc1TSkXa9dPvGhpg">UCdlTT3Brc1TSkXa9dPvGhpg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -205,7 +205,7 @@
   "@type": "GovernmentOrganization",
   "description": "law enforcement agency of the European Union","additionalType": "http://www.wikidata.org/entity/Q112827555",
   "url": "https://www.govdirectory.org/european-union/Q207203",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=europol.europa.eu","https://x.com/Europol","https://www.instagram.com/europol.eu/","https://www.facebook.com/europol","https://www.youtube.com/channel/UCdlTT3Brc1TSkXa9dPvGhpg","https://www.linkedin.com/company/europol/","http://wikidata.org/entity/Q207203"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=europol.europa.eu","https://x.com/Europol","https://www.instagram.com/europol.eu/","https://www.facebook.com/europol","https://www.youtube.com/channel/UCdlTT3Brc1TSkXa9dPvGhpg","https://www.linkedin.com/company/europol/","http://wikidata.org/entity/Q207203"],
   "name": "Europol"
 }
 </script>
@@ -214,7 +214,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

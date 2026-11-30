@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/germany/Q56034">Federal Foreign Office</a></li><li>Official website: <a href="https://germania.diplo.de/">germania.diplo.de/</a></li>
                     <li>Phone: <a href="tel:&#43;7-495-937-9500">&#43;7-495-937-9500</a></li>
-                    <li>Led by: Alexander Graf Lambsdorff</li>
+                    <li>Led by: Clemens von Goetze</li>
                     <li>Main regulatory text: <a href="https://www.gesetze-im-internet.de/gad/BJNR018420990.html">Gesetz über den Auswärtigen Dienst</a></li>
                 </ul>
                 
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,12 +122,12 @@
         <td><a rel="nofollow" href="https://www.instagram.com/german_embassy_msk/">german_embassy_msk</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/DeutscheBotschaftMoskau">DeutscheBotschaftMoskau</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/germania_online">germania_online</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/germania_online">germania_online</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -199,7 +199,7 @@
   "@type": "GovernmentOrganization",
   "description": "German diplomatic mission","additionalType": "http://www.wikidata.org/entity/Q3917681",
   "url": "https://www.govdirectory.org/germany/Q4373990",
-  "sameAs": ["https://x.com/germania_online","https://www.instagram.com/german_embassy_msk/","https://www.facebook.com/DeutscheBotschaftMoskau","https://vk.com/germania_online","https://t.me/s/germania_online","http://wikidata.org/entity/Q4373990"],
+  "sameAs": ["https://x.com/germania_online","https://www.instagram.com/german_embassy_msk/","https://www.facebook.com/DeutscheBotschaftMoskau","https://vk.ru/germania_online","https://t.me/s/germania_online","http://wikidata.org/entity/Q4373990"],
   "name": "Embassy of Germany, Moscow"
 }
 </script>
@@ -208,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

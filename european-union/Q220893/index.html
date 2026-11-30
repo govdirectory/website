@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,7 +119,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=ombudsman.europa.eu">ombudsman.europa.eu</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=ombudsman.europa.eu">ombudsman.europa.eu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -130,7 +130,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/euombudsman/">euombudsman</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCLts4HFB_SFy8_55oaKAswg">UCLts4HFB_SFy8_55oaKAswg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3899">
@@ -211,7 +211,7 @@
   "@type": "GovernmentOrganization",
   "description": "body of the European Union investigating complaints about poor administration by EU institutions or other EU bodies","additionalType": "http://www.wikidata.org/entity/Q4936585",
   "url": "https://www.govdirectory.org/european-union/Q220893",
-  "sameAs": ["https://www.threads.com/@euombudsman","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=ombudsman.europa.eu","https://x.com/EUombudsman","https://www.instagram.com/euombudsman/","https://www.youtube.com/channel/UCLts4HFB_SFy8_55oaKAswg","https://medium.com/@EUombudsman","https://fedirect.toolforge.org/?id=ombudsman@social.network.europa.eu","https://www.linkedin.com/company/european-ombudsman/","http://wikidata.org/entity/Q220893"],
+  "sameAs": ["https://www.threads.com/@euombudsman","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=ombudsman.europa.eu","https://x.com/EUombudsman","https://www.instagram.com/euombudsman/","https://www.youtube.com/channel/UCLts4HFB_SFy8_55oaKAswg","https://medium.com/@EUombudsman","https://fedirect.toolforge.org/?id=ombudsman@social.network.europa.eu","https://www.linkedin.com/company/european-ombudsman/","http://wikidata.org/entity/Q220893"],
   "name": "European Ombudsman"
 }
 </script>
@@ -220,7 +220,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

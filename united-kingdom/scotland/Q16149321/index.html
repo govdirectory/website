@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="HIAL">
+    <meta name="description" content="Scottish air transport company">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/united-kingdom/">United Kingdom</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q16149321" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q16149321%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Highlands and Islands Airports</h1><p lang="gd">HIAL</p><div class="header-lower">
+        <h1 lang="en">Highlands and Islands Airports</h1><p lang="en">Scottish air transport company</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.hial.co.uk/">www.hial.co.uk/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,7 +122,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/hial_airports/">hial_airports</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/hialairports">hialairports</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -193,7 +193,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "HIAL","additionalType": "http://www.wikidata.org/entity/Q137322982",
+  "description": "Scottish air transport company","additionalType": "http://www.wikidata.org/entity/Q137322982",
   "url": "https://www.govdirectory.org/united-kingdom/Q16149321",
   "sameAs": ["https://x.com/Hial_Airports","https://www.instagram.com/hial_airports/","https://www.facebook.com/hialairports","https://www.linkedin.com/company/hial-airports/","http://wikidata.org/entity/Q16149321"],
   "name": "Highlands and Islands Airports"
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="Bulgarian Ministry of Environment and Water">
+    <meta name="description" content="Bulgarian ministry">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/bulgaria/">Bulgaria</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q12286834" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q12286834%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Ministry of Environment and Water</h1><p lang="en">Bulgarian Ministry of Environment and Water</p><div class="header-lower">
+        <h1 lang="en">Ministry of Environment and Water</h1><p lang="en">Bulgarian ministry</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.moew.government.bg/en/?show=226&amp;lang=en">www.moew.government.bg/en/?show=226&amp;lang=en</a></li>
                     <li>Phone: <a href="tel:&#43;359-2-940-62-22">&#43;359-2-940-62-22</a></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:edno_gishe@moew.government.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
         <td><a rel="nofollow" href="https://x.com/MOEWBG">MOEWBG</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/100064729357198">100064729357198</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -191,7 +191,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "Bulgarian Ministry of Environment and Water","additionalType": "http://www.wikidata.org/entity/Q136069342",
+  "description": "Bulgarian ministry","additionalType": "http://www.wikidata.org/entity/Q136069342",
   "url": "https://www.govdirectory.org/bulgaria/Q12286834",
   "sameAs": ["https://x.com/MOEWBG","https://www.facebook.com/100064729357198","https://www.linkedin.com/company/министерство-на-околната-среда-и-водите/","http://wikidata.org/entity/Q12286834"],
   "name": "Ministry of Environment and Water"
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

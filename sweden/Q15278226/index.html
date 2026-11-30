@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q4294535">Ministry of Education and Research</a></li><li>Official website: <a href="https://www.uka.se">www.uka.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-563-085-00">&#43;46-8-563-085-00</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Martin Norsell</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2012-810">Förordning (2012:810) med instruktion för Universitetskanslersämbetet</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@uka.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -188,7 +188,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

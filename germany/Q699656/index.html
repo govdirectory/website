@@ -100,7 +100,7 @@
                     <a class="btn" href="https://www.bmel.de/DE/serviceseiten/kontakt/kontakt_node.html">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -123,7 +123,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=bmel.de">bmel.de</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=bmel.de">bmel.de</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -134,7 +134,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/lebensministerium/">lebensministerium</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC8vNeptksGfl32FMaj-NBqw">UC8vNeptksGfl32FMaj-NBqw</a></td>
     </tr>
     </table>
@@ -203,7 +203,7 @@
   "@type": "GovernmentOrganization",
   "description": "federal ministry of the Federal Republic of Germany","additionalType": "http://www.wikidata.org/entity/Q896375",
   "url": "https://www.govdirectory.org/germany/Q699656",
-  "sameAs": ["https://www.threads.com/@lebensministerium","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=bmel.de","https://x.com/bmel","https://www.instagram.com/lebensministerium/","https://www.youtube.com/channel/UC8vNeptksGfl32FMaj-NBqw","http://wikidata.org/entity/Q699656"],
+  "sameAs": ["https://www.threads.com/@lebensministerium","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=bmel.de","https://x.com/bmel","https://www.instagram.com/lebensministerium/","https://www.youtube.com/channel/UC8vNeptksGfl32FMaj-NBqw","http://wikidata.org/entity/Q699656"],
   "name": "Federal Ministry of Agriculture, Food and Regional Identity"
 }
 </script>
@@ -212,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

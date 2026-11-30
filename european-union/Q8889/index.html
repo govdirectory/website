@@ -95,10 +95,12 @@
             </div>
 
             <div class="center-text action-boxes"><div>
+                    <a class="btn" href="https://www.europarl.europa.eu/portal/en/contact">Visit contact page</a>
+                </div><div>
                     <a class="btn" href="https://www.europarl.europa.eu/petitions/en/home">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -125,7 +127,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=europarl.europa.eu">europarl.europa.eu</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=europarl.europa.eu">europarl.europa.eu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12542">
         <td lang="mul">WhatsApp</td>
@@ -140,16 +142,16 @@
         <td><a rel="nofollow" href="https://www.instagram.com/europeanparliament/">europeanparliament</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/europeanparliament">europeanparliament</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCvU4p_w08osQsrNi_I4ZtDA">UCvU4p_w08osQsrNi_I4ZtDA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2984">
-        <td lang="mul">Snapchat</td>
-        <td><a rel="nofollow" href="https://www.snapchat.com/add/europarl">europarl</a></td>
+        <td lang="en">Snapchat</td>
+        <td><a rel="nofollow" href="https://www.snapchat.com/@europarl">europarl</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
@@ -233,7 +235,7 @@
   "@type": "GovernmentOrganization",
   "description": "parliament of the European Union directly elected by the citizens of the Union","additionalType": "http://www.wikidata.org/entity/Q748720",
   "url": "https://www.govdirectory.org/european-union/Q8889",
-  "sameAs": ["https://open.spotify.com/user/1138287535","https://www.threads.com/@europeanparliament","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=europarl.europa.eu","https://www.whatsapp.com/channel/0029VaVRYtV0Qeae109Zu40T","https://x.com/Europarl_EN","https://www.instagram.com/europeanparliament/","https://www.facebook.com/europeanparliament","https://www.youtube.com/channel/UCvU4p_w08osQsrNi_I4ZtDA","https://www.snapchat.com/add/europarl","https://www.flickr.com/people/36612355@N08","https://www.pinterest.com/europeanparliament/","https://www.linkedin.com/company/european-parliament/","https://www.tiktok.com/@europeanparliament","http://wikidata.org/entity/Q8889"],
+  "sameAs": ["https://open.spotify.com/user/1138287535","https://www.threads.com/@europeanparliament","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=europarl.europa.eu","https://www.whatsapp.com/channel/0029VaVRYtV0Qeae109Zu40T","https://x.com/Europarl_EN","https://www.instagram.com/europeanparliament/","https://www.facebook.com/europeanparliament","https://www.youtube.com/channel/UCvU4p_w08osQsrNi_I4ZtDA","https://www.snapchat.com/@europarl","https://www.flickr.com/people/36612355@N08","https://www.pinterest.com/europeanparliament/","https://www.linkedin.com/company/european-parliament/","https://www.tiktok.com/@europeanparliament","http://wikidata.org/entity/Q8889"],
   "name": "European Parliament"
 }
 </script>
@@ -242,7 +244,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -100,7 +100,7 @@
                     <a class="btn" href="https://malmo.se/initiativet">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,20 +121,12 @@
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/malmostad">malmostad</a></td>
     </tr>
-    <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
-        <td lang="mul">Instagram</td>
-        <td><a rel="nofollow" href="https://www.instagram.com/malmo_stad_officiell/">malmo_stad_officiell</a></td>
-    </tr>
-    <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
-        <td><a rel="nofollow" href="https://www.facebook.com/malmostad">malmostad</a></td>
-    </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/malmostad">malmostad</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC_oyf5yX72cMuyYNBawSFzw">UC_oyf5yX72cMuyYNBawSFzw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -207,7 +199,7 @@
   "@type": "GovernmentOrganization",
   "description": "municipality in Skåne County, Sweden","additionalType": "http://www.wikidata.org/entity/Q127448",
   "url": "https://www.govdirectory.org/sweden/Q503361",
-  "sameAs": ["https://x.com/malmostad","https://www.instagram.com/malmo_stad_officiell/","https://www.facebook.com/malmostad","https://github.com/malmostad","https://www.youtube.com/channel/UC_oyf5yX72cMuyYNBawSFzw","https://www.linkedin.com/company/malmo-stad/","http://wikidata.org/entity/Q503361"],
+  "sameAs": ["https://x.com/malmostad","https://github.com/malmostad","https://www.youtube.com/channel/UC_oyf5yX72cMuyYNBawSFzw","https://www.linkedin.com/company/malmo-stad/","http://wikidata.org/entity/Q503361"],
   "name": "Malmö Municipality"
 }
 </script>
@@ -216,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

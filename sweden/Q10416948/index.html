@@ -86,7 +86,7 @@
         </div>
         <h1 lang="en">Swedish Agency for Government Employers</h1><p lang="en">Swedish administrative authority</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Parent organization: <a href="/sweden/Q1774229">Ministry of Finance of Sweden</a></li><li>Official website: <a href="http://www.arbetsgivarverket.se">www.arbetsgivarverket.se</a></li>
+                <ul><li>Parent organization: <a href="/sweden/Q1774229">Ministry of Finance of Sweden</a></li><li>Official website: <a href="https://www.arbetsgivarverket.se">www.arbetsgivarverket.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-700-13-00">&#43;46-8-700-13-00</a></li>
                     <li>Led by: Gunnar Holmgren</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-829">Förordning (2007:829) med instruktion för Arbetsgivarverket</a></li>
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@arbetsgivarverket.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,11 +121,11 @@
         <td><a rel="nofollow" href="https://x.com/arbetsgivarverk">arbetsgivarverk</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/arbetsgivarverket">arbetsgivarverket</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCY04Cr0gnbJwLbe_4too1Lw">UCY04Cr0gnbJwLbe_4too1Lw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -207,7 +207,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

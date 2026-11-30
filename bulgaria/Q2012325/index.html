@@ -85,20 +85,20 @@
         </div>
         <h1 lang="en">Pravets</h1><p lang="en">municipality in Sofia oblast, Bulgaria</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.pravetz.org">www.pravetz.org</a></li>
+                <ul><li>Official website: <a href="https://www.pravets.bg/">www.pravets.bg/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
-                
+                <p><a href="https://en.wikipedia.org/wiki/Pravets_Municipality">Read more on Wikipedia.</a></p>
             </div>
 
             <div class="center-text action-boxes"><div>
                     <a class="btn" href="mailto:obshtina@pravets.bg">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -187,7 +187,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

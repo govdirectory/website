@@ -100,7 +100,7 @@
                     <a class="btn" href="https://www.ela.europa.eu/en/contact">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -126,16 +126,12 @@
         <td><a rel="nofollow" href="https://www.instagram.com/eulabourauthority/">eulabourauthority</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/europeanlabourauthority">europeanlabourauthority</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC2VLQeRU2FQZxa43B9wQ10Q">UC2VLQeRU2FQZxa43B9wQ10Q</a></td>
-    </tr>
-    <tr data-wd-prop="http://www.wikidata.org/entity/P4033">
-        <td lang="en">Mastodon</td>
-        <td><a rel="nofollow" href="https://fedirect.toolforge.org/?id=ELA@social.network.europa.eu">ELA@social.network.europa.eu</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
         <td lang="en">LinkedIn</td>
@@ -207,7 +203,7 @@
   "@type": "GovernmentOrganization",
   "description": "European Union agency, that makes sure cross-border labour and social security rules are applied properly in the EU","additionalType": "http://www.wikidata.org/entity/Q112827555",
   "url": "https://www.govdirectory.org/european-union/Q56296301",
-  "sameAs": ["https://x.com/EU_ELA","https://www.instagram.com/eulabourauthority/","https://www.facebook.com/europeanlabourauthority","https://www.youtube.com/channel/UC2VLQeRU2FQZxa43B9wQ10Q","https://fedirect.toolforge.org/?id=ELA@social.network.europa.eu","https://www.linkedin.com/company/european-labour-authority/","http://wikidata.org/entity/Q56296301"],
+  "sameAs": ["https://x.com/EU_ELA","https://www.instagram.com/eulabourauthority/","https://www.facebook.com/europeanlabourauthority","https://www.youtube.com/channel/UC2VLQeRU2FQZxa43B9wQ10Q","https://www.linkedin.com/company/european-labour-authority/","http://wikidata.org/entity/Q56296301"],
   "name": "European Labour Authority"
 }
 </script>
@@ -216,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

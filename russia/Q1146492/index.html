@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,7 +118,7 @@
         <td><a rel="nofollow" href="https://rutube.ru/channel/24675435/">24675435</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P14092">
-        <td lang="en">Max</td>
+        <td lang="mul">Max</td>
         <td><a rel="nofollow" href="https://max.ru/morf">morf</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
@@ -130,12 +130,12 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mil_ru/">mil_ru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/mod.mil.rus">mod.mil.rus</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/mil">mil</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/mil">mil</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
@@ -219,7 +219,7 @@
   "@type": "GovernmentOrganization",
   "description": "governing body of the Russian Armed Forces","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q1146492",
-  "sameAs": ["https://rutube.ru/channel/24675435/","https://max.ru/morf","https://x.com/mod_russia","https://www.instagram.com/mil_ru/","https://www.facebook.com/mod.mil.rus","https://vk.com/mil","https://www.flickr.com/people/127062997@N06","https://t.me/s/mod_russia","https://t.me/s/mod_russia_en","https://ok.ru/mil","http://wikidata.org/entity/Q1146492"],
+  "sameAs": ["https://rutube.ru/channel/24675435/","https://max.ru/morf","https://x.com/mod_russia","https://www.instagram.com/mil_ru/","https://www.facebook.com/mod.mil.rus","https://vk.ru/mil","https://www.flickr.com/people/127062997@N06","https://t.me/s/mod_russia","https://t.me/s/mod_russia_en","https://ok.ru/mil","http://wikidata.org/entity/Q1146492"],
   "name": "Ministry of Defense of the Russian Federation"
 }
 </script>
@@ -228,7 +228,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

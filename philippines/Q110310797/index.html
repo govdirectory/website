@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,12 +117,16 @@
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/DMWPHL">DMWPHL</a></td>
     </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P2003">
+        <td lang="mul">Instagram</td>
+        <td><a rel="nofollow" href="https://www.instagram.com/dmwphl/">dmwphl</a></td>
+    </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/dmwphl">dmwphl</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCC1FaiZkfkXIuEnFcyKhL3w">UCC1FaiZkfkXIuEnFcyKhL3w</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P7085">
@@ -195,7 +199,7 @@
   "@type": "GovernmentOrganization",
   "description": "executive department of the Philippine government","additionalType": "http://www.wikidata.org/entity/Q111188397",
   "url": "https://www.govdirectory.org/philippines/Q110310797",
-  "sameAs": ["https://x.com/DMWPHL","https://www.facebook.com/dmwphl","https://www.youtube.com/channel/UCC1FaiZkfkXIuEnFcyKhL3w","https://www.tiktok.com/@dmwphl","http://wikidata.org/entity/Q110310797"],
+  "sameAs": ["https://x.com/DMWPHL","https://www.instagram.com/dmwphl/","https://www.facebook.com/dmwphl","https://www.youtube.com/channel/UCC1FaiZkfkXIuEnFcyKhL3w","https://www.tiktok.com/@dmwphl","http://wikidata.org/entity/Q110310797"],
   "name": "Department of Migrant Workers"
 }
 </script>
@@ -204,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

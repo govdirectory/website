@@ -88,7 +88,7 @@
                 <ul><li>Official website: <a href="https://elections.alamancecountync.gov/">elections.alamancecountync.gov/</a></li>
                     <li>Phone: <a href="tel:&#43;1-336-570-6755">&#43;1-336-570-6755</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="https://www.ncleg.gov/Laws/GeneralStatutes">North Carolina General Statutes</a></li>
                 </ul>
                 
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:Alamance.BOElections@alamance-nc.com">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -187,7 +187,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

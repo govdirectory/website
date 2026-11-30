@@ -100,7 +100,7 @@
                     <a class="btn" href="https://www.developpementdurable.be/fr/contact">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -119,18 +119,18 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=fido-ifdd-be.bsky.social">fido-ifdd-be.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=fido-ifdd-be.bsky.social">fido-ifdd-be.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/FIDO_BE">FIDO_BE</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/FIDO.IFDD.SDGs.be">FIDO.IFDD.SDGs.be</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC8nPC_Fon60k2oA_FOHVaiA">UC8nPC_Fon60k2oA_FOHVaiA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -203,7 +203,7 @@
   "@type": "GovernmentOrganization",
   "description": "Belgian federal government service","additionalType": "http://www.wikidata.org/entity/Q21004446",
   "url": "https://www.govdirectory.org/belgium/Q20897940",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=fido-ifdd-be.bsky.social","https://x.com/FIDO_BE","https://www.facebook.com/FIDO.IFDD.SDGs.be","https://www.youtube.com/channel/UC8nPC_Fon60k2oA_FOHVaiA","https://www.linkedin.com/company/ifdd-fido/","http://wikidata.org/entity/Q20897940"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=fido-ifdd-be.bsky.social","https://x.com/FIDO_BE","https://www.facebook.com/FIDO.IFDD.SDGs.be","https://www.youtube.com/channel/UC8nPC_Fon60k2oA_FOHVaiA","https://www.linkedin.com/company/ifdd-fido/","http://wikidata.org/entity/Q20897940"],
   "name": "Federal Institute for Sustainable Development"
 }
 </script>
@@ -212,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

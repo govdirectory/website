@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:Washington@diplobel.fed.be">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,7 +121,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=belgiumintheusa.bsky.social">belgiumintheusa.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=belgiumintheusa.bsky.social">belgiumintheusa.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -132,7 +132,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/belgium_unitedstates/">belgium_unitedstates</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/BelgiumintheUSA">BelgiumintheUSA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -205,7 +205,7 @@
   "@type": "GovernmentOrganization",
   "description": "Belgian diplomatic mission","additionalType": "http://www.wikidata.org/entity/Q3917681",
   "url": "https://www.govdirectory.org/belgium/Q5369570",
-  "sameAs": ["https://www.threads.com/@belgium_unitedstates","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=belgiumintheusa.bsky.social","https://x.com/BelgiumintheUSA","https://www.instagram.com/belgium_unitedstates/","https://www.facebook.com/BelgiumintheUSA","https://www.linkedin.com/company/belgiumintheusa/","http://wikidata.org/entity/Q5369570"],
+  "sameAs": ["https://www.threads.com/@belgium_unitedstates","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=belgiumintheusa.bsky.social","https://x.com/BelgiumintheUSA","https://www.instagram.com/belgium_unitedstates/","https://www.facebook.com/BelgiumintheUSA","https://www.linkedin.com/company/belgiumintheusa/","http://wikidata.org/entity/Q5369570"],
   "name": "Embassy of Belgium, Washington, D.C."
 }
 </script>
@@ -214,7 +214,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

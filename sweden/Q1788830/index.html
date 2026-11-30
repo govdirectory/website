@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q1774229">Ministry of Finance of Sweden</a></li><li>Official website: <a href="https://www.konsumentverket.se">www.konsumentverket.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-77-142-33-00">&#43;46-77-142-33-00</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Lena Aronsson</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2009-607">Förordning (2009:607) med instruktion för Konsumentverket</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:konsumentverket@konsumentverket.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,11 +121,11 @@
         <td><a rel="nofollow" href="https://x.com/Konsumentverket">Konsumentverket</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/konsumentverket">konsumentverket</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCvw_wn2TVuph4hKGrdgbWYw">UCvw_wn2TVuph4hKGrdgbWYw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -207,7 +207,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.mofa.go.jp/mofaj/">www.mofa.go.jp/mofaj/</a></li>
                     <li>Phone: <a href="tel:&#43;81-3-3580-3311">&#43;81-3-3580-3311</a></li>
-                    <li>Led by: Takeshi Iwaya</li>
+                    <li>Led by: Toshimitsu Motegi</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:mail-han@mofa.go.jp">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -132,15 +132,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/mofa.jp_en/">mofa.jp_en</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Mofa.Japan.en">Mofa.Japan.en</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Mofa.Japan">Mofa.Japan</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCooFm-JPL0IcKDk1g3B2Zow">UCooFm-JPL0IcKDk1g3B2Zow</a></td>
     </tr>
     </table>
@@ -218,7 +218,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

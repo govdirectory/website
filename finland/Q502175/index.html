@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Sodankylä</h1><p lang="en">municipality in the region of Lapland in Finland</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://www.sodankyla.fi/ps/">www.sodankyla.fi/ps/</a></li>
+                <ul><li>Official website: <a href="https://www.sodankyla.fi/en/">www.sodankyla.fi/en/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -95,10 +95,12 @@
             </div>
 
             <div class="center-text action-boxes"><div>
+                    <a class="btn" href="mailto:kirjaamo@sodankyla.fi">Send an email</a>
+                </div><div>
                     <a class="btn" href="https://www.kuntalaisaloite.fi/sv/sok?municipalities=758">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +126,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/munsodankyla/">munsodankyla</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/sodankylankunta">sodankylankunta</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCOvdvuxvd_k9CMQzPL9k_HQ">UCOvdvuxvd_k9CMQzPL9k_HQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -210,7 +212,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

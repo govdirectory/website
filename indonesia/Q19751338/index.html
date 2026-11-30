@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Ministry of Creative Economy/Creative Economy Agency</h1><p lang="en">Govermental agency in Indonesia</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <span class="text-grey">[missing data]</span></li>
+                <ul><li>Official website: <a href="https://ekraf.go.id/">ekraf.go.id/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: Triawan Munaf</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,7 +118,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ekraf.ri/">ekraf.ri</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC8dHRLsScPvS0q0INMZazag">UC8dHRLsScPvS0q0INMZazag</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P7085">
@@ -200,7 +200,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,7 +118,7 @@
         <td><a rel="nofollow" href="https://x.com/JapanEmbPNG">JapanEmbPNG</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/%e5%9c%a8%e3%83%91%e3%83%97%e3%82%a2%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%ae%e3%83%8b%e3%82%a2%e6%97%a5%e6%9c%ac%e5%9b%bd%e5%a4%a7%e4%bd%bf%e9%a4%a8-Embassy-of-Japan-in-Papua-New-Guinea--61556164181865">在パプアニューギニア日本国大使館-Embassy-of-Japan-in-Papua-New-Guinea--61556164181865</a></td>
     </tr>
     </table>
@@ -196,7 +196,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

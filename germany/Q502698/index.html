@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:presse@bmi.bund.de">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,7 +121,7 @@
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=bmi.bund.de">bmi.bund.de</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=bmi.bund.de">bmi.bund.de</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -132,7 +132,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/bmi_bund/">bmi_bund</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCEj9_d1bBphisn1KSv96TZA">UCEj9_d1bBphisn1KSv96TZA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4033">
@@ -209,7 +209,7 @@
   "@type": "GovernmentOrganization",
   "description": "Ministry of the Interior of Germany","additionalType": "http://www.wikidata.org/entity/Q896375",
   "url": "https://www.govdirectory.org/germany/Q502698",
-  "sameAs": ["https://www.threads.com/@bmi_bund","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=bmi.bund.de","https://x.com/BMI_Bund","https://www.instagram.com/bmi_bund/","https://www.youtube.com/channel/UCEj9_d1bBphisn1KSv96TZA","https://fedirect.toolforge.org/?id=bmi@social.bund.de","https://www.linkedin.com/company/bundesinnenministerium/","http://wikidata.org/entity/Q502698"],
+  "sameAs": ["https://www.threads.com/@bmi_bund","https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=bmi.bund.de","https://x.com/BMI_Bund","https://www.instagram.com/bmi_bund/","https://www.youtube.com/channel/UCEj9_d1bBphisn1KSv96TZA","https://fedirect.toolforge.org/?id=bmi@social.bund.de","https://www.linkedin.com/company/bundesinnenministerium/","http://wikidata.org/entity/Q502698"],
   "name": "Federal Ministry of the Interior"
 }
 </script>
@@ -218,7 +218,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

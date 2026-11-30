@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Ydre Municipality</h1><p lang="en">municipality in Östergötland County, Sweden</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://www.ydre.se">www.ydre.se</a></li>
+                <ul><li>Official website: <a href="https://www.ydre.se">www.ydre.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-381-66-12-00">&#43;46-381-66-12-00</a></li>
                     <li>Led by: Elisabet Hagström</li>
                     <li>Main regulatory text: <a href="https://www.riksdagen.se/sv/dokument-lagar/dokument/svensk-forfattningssamling/kommunallag-2017725_sfs-2017-725">Kommunallag (2017:725)</a></li>
@@ -102,7 +102,7 @@
                     <a class="btn" href="https://www.ydre.se/politikorganisation/demokrati/medborgarforslag.4.629eeb69120c91b191a80002032.html">Make a citizen's initiative</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +124,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ydre.kommun/">ydre.kommun</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Ydre-kommun-716030335138992">Ydre-kommun-716030335138992</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCbF5Kbfiu6rL_ZxvPwbq9MQ">UCbF5Kbfiu6rL_ZxvPwbq9MQ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -210,7 +210,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

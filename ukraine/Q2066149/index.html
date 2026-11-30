@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://mod.gov.ua/">mod.gov.ua/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
-                    <li>Led by: Michael Fedorov</li>
+                    <li>Led by: Yevhenii Khmara</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
                 
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:admou@mil.gov.ua">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,20 +124,24 @@
         <td><a rel="nofollow" href="https://www.instagram.com/ministry_of_defense_ua/">ministry_of_defense_ua</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/MinistryofDefence.UA">MinistryofDefence.UA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCWRZ7gEgbry5FI2-46EX3jA">UCWRZ7gEgbry5FI2-46EX3jA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC9czaUKJ_YOY-NHu2_H8rWA">UC9czaUKJ_YOY-NHu2_H8rWA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
         <td><a rel="nofollow" href="https://www.flickr.com/people/ministryofdefenceua">ministryofdefenceua</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
+        <td lang="en">Flickr</td>
+        <td><a rel="nofollow" href="https://www.flickr.com/people/140624011@N02">140624011@N02</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -209,7 +213,7 @@
   "@type": "GovernmentOrganization",
   "description": "Ukrainian government ministry responsible for military and national defense matters","additionalType": "http://www.wikidata.org/entity/Q7878545",
   "url": "https://www.govdirectory.org/ukraine/Q2066149",
-  "sameAs": ["https://x.com/DefenceU","https://www.instagram.com/ministry_of_defense_ua/","https://www.facebook.com/MinistryofDefence.UA","https://www.youtube.com/channel/UCWRZ7gEgbry5FI2-46EX3jA","https://www.youtube.com/channel/UC9czaUKJ_YOY-NHu2_H8rWA","https://www.flickr.com/people/ministryofdefenceua","https://t.me/s/ministry_of_defense_ua","http://wikidata.org/entity/Q2066149"],
+  "sameAs": ["https://x.com/DefenceU","https://www.instagram.com/ministry_of_defense_ua/","https://www.facebook.com/MinistryofDefence.UA","https://www.youtube.com/channel/UCWRZ7gEgbry5FI2-46EX3jA","https://www.youtube.com/channel/UC9czaUKJ_YOY-NHu2_H8rWA","https://www.flickr.com/people/ministryofdefenceua","https://www.flickr.com/people/140624011@N02","https://t.me/s/ministry_of_defense_ua","http://wikidata.org/entity/Q2066149"],
   "name": "Ministry of Defence of Ukraine"
 }
 </script>
@@ -218,7 +222,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

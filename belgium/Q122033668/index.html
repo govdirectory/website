@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Permanent Representation of Belgium to the International Institutions in The Hague</h1><p lang="en">Belgian diplomatic mission</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://netherlands.diplomatie.belgium.be/fr/ambassade-et-autres-representations/autres-representations/representation-permanente-aupres-des">netherlands.diplomatie.belgium.be/fr/ambassade-et-autres-representations/autres-representations/representation-permanente-aupres-des</a></li>
+                <ul><li>Official website: <a href="https://netherlands.diplomatie.belgium.be/fr/ambassade-et-autres-representations/representation-permanente-aupres-des-institutions">netherlands.diplomatie.belgium.be/fr/ambassade-et-autres-representations/representation-permanente-aupres-des-institutions</a></li>
                     <li>Phone: <a href="tel:&#43;31-70-312-34-30">&#43;31-70-312-34-30</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:int.thehague@diplobel.fed.be">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -194,7 +194,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -86,9 +86,9 @@
         <h1 lang="en">Port Authority of New York and New Jersey</h1><p lang="en">transportation facility agency around New York City &amp; New Jersey</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.panynj.gov/">www.panynj.gov/</a></li>
-                    <li>Phone: <span class="text-grey">[missing data]</span></li>
+                    <li>Phone: <a href="tel:&#43;1-212-435-7000">&#43;1-212-435-7000</a></li>
                     <li>Led by: Philip David Kaltenbacher</li>
-                    <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
+                    <li>Main regulatory text: <a href="https://dspace.njstatelib.org/browse/datetext?scope=59b6612d-fd84-46b5-b45f-7856bc9ce544&amp;value=1921&amp;bbm.return=6">New York-New Jersey Port Authority Compact of 1921</a></li>
                 </ul>
                 
                 <p><a href="https://en.wikipedia.org/wiki/Port_Authority_of_New_York_and_New_Jersey">Read more on Wikipedia.</a></p>
@@ -96,9 +96,11 @@
 
             <div class="center-text action-boxes"><div>
                     <a class="btn" href="https://www.panynj.gov/port-authority/en/help-center/contact-us.html">Visit contact page</a>
+                </div><div>
+                    <a class="btn" href="https://www.panynj.gov/forms/af/port-authority/public-records-access-form.html">Make a freedom of information request</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,11 +126,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/theportauthority_ny_nj/">theportauthority_ny_nj</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/PANYNJ">PANYNJ</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UC0oDGn1ZiBxthMKeVcx4Vmg">UC0oDGn1ZiBxthMKeVcx4Vmg</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -214,7 +216,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

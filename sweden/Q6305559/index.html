@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q1780908">Ministry of Employment of Sweden</a></li><li>Official website: <a href="https://www.barnombudsmannen.se">www.barnombudsmannen.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-692-29-50">&#43;46-8-692-29-50</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Juno Blom</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-1021">Förordning (2007:1021) med instruktion för Barnombudsmannenr</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:info@barnombudsmannen.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -195,7 +195,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="statutory city in Liberec District, Liberec Region, Czechia">
+    <meta name="description" content="statutory city in the Czech Republic">
 
     <noscript>
         <style>
@@ -83,7 +83,7 @@
             <a class="btn rounded" href="/czech-republic/">Czech Republic</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q146351" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q146351%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Liberec</h1><p lang="en">statutory city in Liberec District, Liberec Region, Czechia</p><div class="header-lower">
+        <h1 lang="en">Liberec</h1><p lang="en">statutory city in the Czech Republic</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.liberec.cz/">www.liberec.cz/</a></li>
                     <li>Phone: <a href="tel:&#43;420%20485%20243%20111">&#43;420 485 243 111</a></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:info@magistrat.liberec.cz">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,11 +120,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/visitliberec/">visitliberec</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/liberec">liberec</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCE8-FJ4Qgnsrwfi_Iv5OX0A">UCE8-FJ4Qgnsrwfi_Iv5OX0A</a></td>
     </tr>
     </table>
@@ -191,7 +191,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "statutory city in Liberec District, Liberec Region, Czechia","additionalType": "http://www.wikidata.org/entity/Q7819319",
+  "description": "statutory city in the Czech Republic","additionalType": "http://www.wikidata.org/entity/Q7819319",
   "url": "https://www.govdirectory.org/czech-republic/Q146351",
   "sameAs": ["https://www.instagram.com/visitliberec/","https://www.facebook.com/liberec","https://www.youtube.com/channel/UCE8-FJ4Qgnsrwfi_Iv5OX0A","http://wikidata.org/entity/Q146351"],
   "name": "Liberec"
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

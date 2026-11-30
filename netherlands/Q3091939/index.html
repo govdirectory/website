@@ -54,7 +54,7 @@
 
     <meta name="fediverse:creator" content="@govdirectory@wikis.world" />
 
-    <meta name="description" content="Nederlandse overheidsinstantie">
+    <meta name="description" content="Dutch government agency">
 
     <noscript>
         <style>
@@ -83,9 +83,9 @@
             <a class="btn rounded" href="/netherlands/">Netherlands</a><a class="btn rounded wikidata-btn" href="https://www.wikidata.org/wiki/Q3091939" title="Edit on Wikidata"><img loading="lazy" src="/wikidata.svg" aria-hidden="true" width="18" height="10"></a>
             <a class="btn rounded wikidata-btn" href="https://www.wikidata.org/w/index.php?action=edit&title=Wikidata:WikiProject_Govdirectory/Error_reports&section=new&preloadtitle=Error+regarding+%7b%7bQ|Q3091939%7d%7d&preload=Wikidata%3AWikiProject_Govdirectory%2FError_reports%2FError_report_template" title="Report a problem"><img loading="lazy" src="/flag.svg" aria-hidden="true" width="18" height="18"></a>
         </div>
-        <h1 lang="en">Dutch Labour Inspectorate</h1><p lang="nl">Nederlandse overheidsinstantie</p><div class="header-lower">
+        <h1 lang="en">Dutch Labour Inspectorate</h1><p lang="en">Dutch government agency</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="https://www.nlarbeidsinspectie.nl/">www.nlarbeidsinspectie.nl/</a></li>
+                <ul><li>Parent organization: <a href="/netherlands/Q1049328">Ministry of Social Affairs and Employment</a></li><li>Official website: <a href="https://www.nlarbeidsinspectie.nl/">www.nlarbeidsinspectie.nl/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -185,7 +185,7 @@
 {
   "@context": "https://schema.org",
   "@type": "GovernmentOrganization",
-  "description": "Nederlandse overheidsinstantie",
+  "description": "Dutch government agency",
   "url": "https://www.govdirectory.org/netherlands/Q3091939",
   "sameAs": ["https://x.com/NLA_Inspectie","https://www.linkedin.com/company/nederlandsearbeidsinspectie/","http://wikidata.org/entity/Q3091939"],
   "name": "Dutch Labour Inspectorate"
@@ -196,7 +196,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

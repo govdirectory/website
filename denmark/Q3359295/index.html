@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:kefm@kefm.dk">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,14 +117,14 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=klimaministeriet.bsky.social">klimaministeriet.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=klimaministeriet.bsky.social">klimaministeriet.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
         <td><a rel="nofollow" href="https://x.com/KlimaMin">KlimaMin</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/klimaministeriet">klimaministeriet</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -197,7 +197,7 @@
   "@type": "GovernmentOrganization",
   "description": "government organization in Copenhagen, Denmark","additionalType": "http://www.wikidata.org/entity/Q110636698",
   "url": "https://www.govdirectory.org/denmark/Q3359295",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=klimaministeriet.bsky.social","https://x.com/KlimaMin","https://www.facebook.com/klimaministeriet","https://www.linkedin.com/company/ministry-of-climate-and-energy/","http://wikidata.org/entity/Q3359295"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=klimaministeriet.bsky.social","https://x.com/KlimaMin","https://www.facebook.com/klimaministeriet","https://www.linkedin.com/company/ministry-of-climate-and-energy/","http://wikidata.org/entity/Q3359295"],
   "name": "Ministry of Energy, Utilities, and Climate"
 }
 </script>
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

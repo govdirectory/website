@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q1774229">Ministry of Finance of Sweden</a></li><li>Official website: <a href="https://www.forskarskattenamnden.se">www.forskarskattenamnden.se</a></li>
                     <li>Phone: <a href="tel:&#43;46-10-574-79-57">&#43;46-10-574-79-57</a></li>
-                    <li>Led by: <span class="text-grey">[missing data]</span></li>
+                    <li>Led by: Christina Eng</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-2007-786">Förordning (2007:786) med instruktion för Forskarskattenämnden</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:kansliet@forskarskattenamnden.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -188,7 +188,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

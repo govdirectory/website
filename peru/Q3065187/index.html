@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -118,16 +118,16 @@
         <td><a rel="nofollow" href="https://x.com/CancilleriaPeru">CancilleriaPeru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/CancilleriaPeru">CancilleriaPeru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCB-od3hGv2VsGn2RlXWd5YA">UCB-od3hGv2VsGn2RlXWd5YA</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
         <td lang="en">Flickr</td>
-        <td><a rel="nofollow" href="https://www.flickr.com/people/cancilleriadeperu">cancilleriadeperu</a></td>
+        <td><a rel="nofollow" href="https://www.flickr.com/people/50197436@N08">50197436@N08</a></td>
     </tr>
     </table>
 
@@ -195,7 +195,7 @@
   "@type": "GovernmentOrganization",
   "description": "government ministry of Peru","additionalType": "http://www.wikidata.org/entity/Q6017592",
   "url": "https://www.govdirectory.org/peru/Q3065187",
-  "sameAs": ["https://x.com/CancilleriaPeru","https://www.facebook.com/CancilleriaPeru","https://www.youtube.com/channel/UCB-od3hGv2VsGn2RlXWd5YA","https://www.flickr.com/people/cancilleriadeperu","http://wikidata.org/entity/Q3065187"],
+  "sameAs": ["https://x.com/CancilleriaPeru","https://www.facebook.com/CancilleriaPeru","https://www.youtube.com/channel/UCB-od3hGv2VsGn2RlXWd5YA","https://www.flickr.com/people/50197436@N08","http://wikidata.org/entity/Q3065187"],
   "name": "Ministry of Foreign Affairs of Peru"
 }
 </script>
@@ -204,7 +204,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

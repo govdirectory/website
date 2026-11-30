@@ -88,7 +88,7 @@
             <div class="infobox">
                 <ul><li>Parent organization: <a href="/sweden/Q4294535">Ministry of Education and Research</a></li><li>Official website: <a href="https://www.uniarts.se/">www.uniarts.se/</a></li>
                     <li>Phone: <a href="tel:&#43;46-8-494-000-00">&#43;46-8-494-000-00</a></li>
-                    <li>Led by: Paula Crabtree</li>
+                    <li>Led by: Ellen Røed</li>
                     <li>Main regulatory text: <a href="http://data.riksdagen.se/dokument/sfs-1993-100">Högskoleförordning (1993:100)</a></li>
                 </ul>
                 
@@ -99,7 +99,7 @@
                     <a class="btn" href="mailto:registrator@uniarts.se">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -121,11 +121,11 @@
         <td><a rel="nofollow" href="https://www.instagram.com/stockholmskonstnarligahogskola/">stockholmskonstnarligahogskola</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/stockholmskonstnarligahogskola">stockholmskonstnarligahogskola</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCEbOm7EQXeZHNrJ7Pjn9fjQ">UCEbOm7EQXeZHNrJ7Pjn9fjQ</a></td>
     </tr>
     </table>
@@ -203,7 +203,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

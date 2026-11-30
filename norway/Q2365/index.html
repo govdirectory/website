@@ -91,14 +91,14 @@
                     <li>Main regulatory text: <a href="https://lovdata.no/dokument/NL/lov/2018-06-22-83">Lov om kommuner og fylkeskommuner (kommuneloven)</a></li>
                 </ul>
                 
-                <p><a href="https://en.wikipedia.org/wiki/Tinn">Read more on Wikipedia.</a></p>
+                <p><a href="https://en.wikipedia.org/wiki/Tinn_Municipality">Read more on Wikipedia.</a></p>
             </div>
 
             <div class="center-text action-boxes"><div>
                     <a class="btn" href="mailto:postmottak@tinn.kommune.no">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -120,7 +120,7 @@
         <td><a rel="nofollow" href="https://x.com/tinnkommune">tinnkommune</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/tinnkommune">tinnkommune</a></td>
     </tr>
     </table>
@@ -198,7 +198,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

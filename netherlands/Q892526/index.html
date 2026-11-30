@@ -85,7 +85,7 @@
         </div>
         <h1 lang="en">Groningen</h1><p lang="en">municipality in the Netherlands</p><div class="header-lower">
             <div class="infobox">
-                <ul><li>Official website: <a href="http://gemeente.groningen.nl/">gemeente.groningen.nl/</a></li>
+                <ul><li>Official website: <a href="https://gemeente.groningen.nl/en">gemeente.groningen.nl/en</a></li>
                     <li>Phone: <a href="tel:&#43;31-50-367-70-00">&#43;31-50-367-70-00</a></li>
                     <li>Led by: Ludolf Sickinghe</li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
@@ -98,7 +98,7 @@
                     <a class="btn" href="https://gemeente.groningen.nl/contact">Visit contact page</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,7 +124,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/gemeente_groningen/">gemeente_groningen</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/groningen050">groningen050</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
@@ -206,7 +206,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

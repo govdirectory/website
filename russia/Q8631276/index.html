@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -122,12 +122,12 @@
         <td><a rel="nofollow" href="https://x.com/MinistryEconomy">MinistryEconomy</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCep8tEzpOpZyaI3_cFhCJ4w">UCep8tEzpOpZyaI3_cFhCJ4w</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/minec_russia">minec_russia</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/minec_russia">minec_russia</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -199,7 +199,7 @@
   "@type": "GovernmentOrganization",
   "description": "Russian economic policy apparatus","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q8631276",
-  "sameAs": ["https://rutube.ru/channel/999390/","https://x.com/MinistryEconomy","https://www.youtube.com/channel/UCep8tEzpOpZyaI3_cFhCJ4w","https://vk.com/minec_russia","https://t.me/s/minec_russia","http://wikidata.org/entity/Q8631276"],
+  "sameAs": ["https://rutube.ru/channel/999390/","https://x.com/MinistryEconomy","https://www.youtube.com/channel/UCep8tEzpOpZyaI3_cFhCJ4w","https://vk.ru/minec_russia","https://t.me/s/minec_russia","http://wikidata.org/entity/Q8631276"],
   "name": "Ministry of Economic Development of Russian Federation"
 }
 </script>
@@ -208,7 +208,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

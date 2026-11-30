@@ -86,7 +86,7 @@
         <h1 lang="en">Police Zone Flemish Ardennes</h1><p lang="en">police zone in Belgium</p><div class="header-lower">
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.politie.be/5425/">www.politie.be/5425/</a></li>
-                    <li>Phone: <a href="tel:&#43;32%2055%2033%2088%2088">&#43;32 55 33 88 88</a></li>
+                    <li>Phone: <a href="tel:&#43;32-55-33-88-88">&#43;32-55-33-88-88</a></li>
                     <li>Led by: <span class="text-grey">[missing data]</span></li>
                     <li>Main regulatory text: <span class="text-grey">[missing data]</span></li>
                 </ul>
@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:pz.vlaamseardennen@police.belgium.eu">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,7 +124,7 @@
         <td><a rel="nofollow" href="https://www.instagram.com/pz_vlaamse_ardennen/">pz_vlaamse_ardennen</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/politiezonevlaamseardennen">politiezonevlaamseardennen</a></td>
     </tr>
     </table>
@@ -202,7 +202,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

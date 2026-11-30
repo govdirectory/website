@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -115,7 +115,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P3185">
         <td lang="en">VK</td>
-        <td><a rel="nofollow" href="https://vk.com/minjust_ru">minjust_ru</a></td>
+        <td><a rel="nofollow" href="https://vk.ru/minjust_ru">minjust_ru</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3789">
         <td lang="mul">Telegram</td>
@@ -187,7 +187,7 @@
   "@type": "GovernmentOrganization",
   "description": "federal ministry of the Russian Federation","additionalType": "http://www.wikidata.org/entity/Q4481741",
   "url": "https://www.govdirectory.org/russia/Q264356",
-  "sameAs": ["https://vk.com/minjust_ru","https://t.me/s/minjust_russia","http://wikidata.org/entity/Q264356"],
+  "sameAs": ["https://vk.ru/minjust_ru","https://t.me/s/minjust_russia","http://wikidata.org/entity/Q264356"],
   "name": "Ministry of Justice of the Russian Federation"
 }
 </script>
@@ -196,7 +196,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

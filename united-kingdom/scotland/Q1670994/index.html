@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:manuscripts@nls.uk">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -117,7 +117,7 @@
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P12361">
         <td lang="en">Bluesky</td>
-        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=natlibscot.bsky.social">natlibscot.bsky.social</a></td>
+        <td><a rel="nofollow" href="https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=natlibscot.bsky.social">natlibscot.bsky.social</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2002">
         <td lang="en">X</td>
@@ -128,15 +128,15 @@
         <td><a rel="nofollow" href="https://www.instagram.com/natlibscot/">natlibscot</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/NationalLibraryOfScotland">NationalLibraryOfScotland</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2037">
-        <td lang="mul">GitHub</td>
+        <td lang="en">GitHub</td>
         <td><a rel="nofollow" href="https://github.com/NationalLibraryOfScotland">NationalLibraryOfScotland</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2397">
-        <td lang="mul">YouTube</td>
+        <td lang="en">YouTube</td>
         <td><a rel="nofollow" href="https://www.youtube.com/channel/UCqEjEs4oSyCyWe4m7J2wpJw">UCqEjEs4oSyCyWe4m7J2wpJw</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P3267">
@@ -213,7 +213,7 @@
   "@type": "GovernmentOrganization",
   "description": "legal deposit library of Scotland","additionalType": "http://www.wikidata.org/entity/Q137322982",
   "url": "https://www.govdirectory.org/united-kingdom/Q1670994",
-  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https://bsky.app/profile/&amp;id=natlibscot.bsky.social","https://x.com/natlibscot","https://www.instagram.com/natlibscot/","https://www.facebook.com/NationalLibraryOfScotland","https://github.com/NationalLibraryOfScotland","https://www.youtube.com/channel/UCqEjEs4oSyCyWe4m7J2wpJw","https://www.flickr.com/people/14456531@N07","https://www.linkedin.com/company/national-library-of-scotland/","http://wikidata.org/entity/Q1670994"],
+  "sameAs": ["https://wikidata-externalid-url.toolforge.org/?p=12361&amp;url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&amp;id=natlibscot.bsky.social","https://x.com/natlibscot","https://www.instagram.com/natlibscot/","https://www.facebook.com/NationalLibraryOfScotland","https://github.com/NationalLibraryOfScotland","https://www.youtube.com/channel/UCqEjEs4oSyCyWe4m7J2wpJw","https://www.flickr.com/people/14456531@N07","https://www.linkedin.com/company/national-library-of-scotland/","http://wikidata.org/entity/Q1670994"],
   "name": "National Library of Scotland"
 }
 </script>
@@ -222,7 +222,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

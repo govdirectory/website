@@ -87,7 +87,7 @@
             <div class="infobox">
                 <ul><li>Official website: <a href="https://www.oppdal.kommune.no/">www.oppdal.kommune.no/</a></li>
                     <li>Phone: <span class="text-grey">[missing data]</span></li>
-                    <li>Led by: Q133861098</li>
+                    <li>Led by: Elisabeth Hals</li>
                     <li>Main regulatory text: <a href="https://lovdata.no/dokument/NL/lov/2018-06-22-83">Lov om kommuner og fylkeskommuner (kommuneloven)</a></li>
                 </ul>
                 
@@ -96,7 +96,7 @@
 
             <div class="center-text action-boxes"></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -114,7 +114,7 @@
       <th class="js-sort-none">Platform</th>
       <th class="js-sort-none">Account</th>
     </tr><tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/Oppdal-Kommune-195800560476574">Oppdal-Kommune-195800560476574</a></td>
     </tr>
     </table>
@@ -192,7 +192,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);

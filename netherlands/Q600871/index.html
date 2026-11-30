@@ -98,7 +98,7 @@
                     <a class="btn" href="mailto:info@overbetuwe.nl">Send an email</a>
                 </div></div>
         </div>
-    <p class="timestamp">Data last updated <time datetime="2026-09-25">2026-09-25</time>.</p>
+    <p class="timestamp">Data last updated <time datetime="2026-11-30">2026-11-30</time>.</p>
     </header>
 </div>
 
@@ -124,8 +124,12 @@
         <td><a rel="nofollow" href="https://www.instagram.com/gemeenteoverbetuwe/">gemeenteoverbetuwe</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P2013">
-        <td lang="mul">Facebook</td>
+        <td lang="en">Facebook</td>
         <td><a rel="nofollow" href="https://www.facebook.com/gemeente.overbetuwe">gemeente.overbetuwe</a></td>
+    </tr>
+    <tr data-wd-prop="http://www.wikidata.org/entity/P4033">
+        <td lang="en">Mastodon</td>
+        <td><a rel="nofollow" href="https://fedirect.toolforge.org/?id=GemeenteOverbetuwe@social.overheid.nl">GemeenteOverbetuwe@social.overheid.nl</a></td>
     </tr>
     <tr data-wd-prop="http://www.wikidata.org/entity/P4264">
         <td lang="en">LinkedIn</td>
@@ -197,7 +201,7 @@
   "@type": "GovernmentOrganization",
   "description": "municipality in Gelderland, the Netherlands","additionalType": "http://www.wikidata.org/entity/Q2039348",
   "url": "https://www.govdirectory.org/netherlands/Q600871",
-  "sameAs": ["https://x.com/Gem_Overbetuwe","https://www.instagram.com/gemeenteoverbetuwe/","https://www.facebook.com/gemeente.overbetuwe","https://www.linkedin.com/company/gemeente-overbetuwe/","http://wikidata.org/entity/Q600871"],
+  "sameAs": ["https://x.com/Gem_Overbetuwe","https://www.instagram.com/gemeenteoverbetuwe/","https://www.facebook.com/gemeente.overbetuwe","https://fedirect.toolforge.org/?id=GemeenteOverbetuwe@social.overheid.nl","https://www.linkedin.com/company/gemeente-overbetuwe/","http://wikidata.org/entity/Q600871"],
   "name": "Overbetuwe"
 }
 </script>
@@ -206,7 +210,7 @@
 const dataTable = document.querySelector('table.container');
 
 if (dataTable) {
-    let tsv = '"Platform","Account",\n';
+    let tsv = '"Platform"\t"Account",\n';
     Array.from(dataTable.children[0].children).forEach((row, index) => {
         if (index === 0) return; 
         const columns = Array.from(row.children);
