@@ -170,6 +170,8 @@ ne
 nepal
 netherlands
 new
+ng
+nigeria
 nl
 NLnet
 norway
