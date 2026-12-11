@@ -184,6 +184,9 @@ views:
   - output: "poland/{{qid}}/index.html"
     query: "generators/poland.rq"
     template: "org.html"
+  - output: "nigeria/{{qid}}/index.html"
+    query: "generators/nigeria.rq"
+    template: "org.html"
 
   - output: "united-kingdom/{{qid}}/index.html"
     query: "generators/united-kingdom.rq"
