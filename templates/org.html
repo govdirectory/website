@@ -123,21 +123,20 @@
 
 <main>
     {{ $socialAccounts := query "account-data.rq" .qid.String }}
+    {{- $contacts := or $details.website $details.phone $details.email $details.contactPage $details.foiUrl $details.citizensInitiatives -}}
 
+    {{ if $socialAccounts }}
     <section class="bg-grey">
         <div class="container move-away">
             <h2 class="m0">Platforms and accounts</h2>
-            {{- if $socialAccounts -}}
             <a id="download" download="{{ .orgLabel }} - {{ .qid }}.tsv" href="#" class="btn need-js">Download (as TSV)</a>
-            {{- end -}}
         </div>
     </section>
 
-    {{ if $socialAccounts }}
         {{ include "social-table.html" $socialAccounts }}
-    {{ else }}
+    {{ else if not $contacts }}
     <div class="container">
-        <p class="call-out">No social media accounts found! Know some? Add them to <a href="https://wikidata.org/wiki/{{ .qid }}">Wikidata</a>.</p>
+        <p class="call-out">No social media accounts or other contact points found! Know some? Add them to <a href="https://wikidata.org/wiki/{{ .qid }}">Wikidata</a>.</p>
     </div>
     {{ end }}
     <div class="container need-js">
