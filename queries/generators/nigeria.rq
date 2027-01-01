@@ -1,0 +1,25 @@
+# expected_result_count: 70
+SELECT DISTINCT
+?qid
+?orgLabel
+?orgDescription
+?type
+?typeLabel
+?country
+WHERE {
+  BIND(wd:Q1033 AS ?country)
+
+  VALUES ?type {
+    wd:Q5440298 # Federal ministries of Nigeria (33)
+    wd:Q465842 # states of Nigeria (37)
+}
+?org wdt:P31 ?type; wdt:P17 ?country .
+
+  MINUS { ?org wdt:P576 [] }
+  MINUS { ?org wdt:P1366 [] }
+  
+  BIND(REPLACE(STR(?org), "http://www.wikidata.org/entity/", "") AS ?qid)
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul" }
+}
+ORDER BY LCASE(STR(?typeLabel)) LCASE(STR(?orgLabel))
