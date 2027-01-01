@@ -15,34 +15,39 @@ WHERE {
   BIND(wd:Q34 AS ?country)
 
   {
-    # agencies with country set to Sweden
-    VALUES ?type {
-      wd:Q68295960 # Swedish government agency (247) ✔
-      wd:Q107407151 # Swedish government agency under the parliament (12) ✔
-      wd:Q127448 # municipality of Sweden (290) ✔
-      wd:Q1754161 # regional council in Sweden (20) ✔
-      wd:Q10397683 # AP-fund (4) ✔
-      wd:Q16296141 # state-owned enterprise (3) ✔
-      wd:Q10330441 # state level departments (10) ✔
-      wd:Q341627 # court of appeal (6) ✔
-      wd:Q2065704 # tingsrätt (48) ✔
-      wd:Q190752 # supreme court (1) ✔
-      wd:Q135399035 # administrative supreme court (1) ✔
-      wd:Q1289455 # administrative court of appeal (4) ✔
-      wd:Q18292311 # migration court (4) ✔
-      wd:Q10530889 # regional rent tribunal (8) ✔
-    }
+    {
+      # agencies with country set to Sweden
+      VALUES ?type {
+        wd:Q68295960 # Swedish government agency (247) ✔
+        wd:Q107407151 # Swedish government agency under the parliament (12) ✔
+        wd:Q127448 # municipality of Sweden (290) ✔
+        wd:Q1754161 # regional council in Sweden (20) ✔
+        wd:Q10397683 # AP-fund (4) ✔
+        wd:Q16296141 # state-owned enterprise (3) ✔
+        wd:Q10330441 # state level departments (10) ✔
+        wd:Q341627 # court of appeal (6) ✔
+        wd:Q2065704 # tingsrätt (48) ✔
+        wd:Q190752 # supreme court (1) ✔
+        wd:Q135399035 # administrative supreme court (1) ✔
+        wd:Q1289455 # administrative court of appeal (4) ✔
+        wd:Q18292311 # migration court (4) ✔
+        wd:Q10530889 # regional rent tribunal (8) ✔
+      }
 
-    ?org wdt:P31 ?type; wdt:P17 ?country .
-  } UNION {
-    # Swedish agencies which does not necessarily have country set to Sweden
-    VALUES ?type {
-      wd:Q108059166 # delegations (7) ✔
-      wd:Q108058047 # general consulates (9) ✔
-      wd:Q3917681 # embassies (91) ✔
+      ?org wdt:P31 ?type; wdt:P17 ?country .
+    } UNION {
+      # Swedish agencies which does not necessarily have country set to Sweden
+      VALUES ?type {
+        wd:Q108059166 # delegations (7) ✔
+        wd:Q108058047 # general consulates (9) ✔
+        wd:Q3917681 # embassies (91) ✔
+      }
+  
+      ?org wdt:P31 ?type; wdt:P137 ?country .
     }
-
-    ?org wdt:P31 ?type; wdt:P137 ?country .
+    OPTIONAL { ?type rdfs:label ?typeLabelEn FILTER(LANG(?typeLabelEn) = "en") }
+    OPTIONAL { ?type rdfs:label ?typeLabelSv FILTER(LANG(?typeLabelSv) = "sv") }
+    OPTIONAL { ?type rdfs:label ?typeLabelMul FILTER(LANG(?typeLabelMul) = "mul") }
   } UNION {
     # special case without a unique type
     VALUES ?org {
@@ -73,8 +78,5 @@ WHERE {
   OPTIONAL { ?org schema:description ?orgDescriptionMul FILTER(LANG(?orgDescriptionMul) = "mul") }
   BIND(COALESCE(?orgDescriptionEn, ?orgDescriptionSv, ?orgDescriptionMul) AS ?orgDescription)
 
-  OPTIONAL { ?type rdfs:label ?typeLabelEn FILTER(LANG(?typeLabelEn) = "en") }
-  OPTIONAL { ?type rdfs:label ?typeLabelSv FILTER(LANG(?typeLabelSv) = "sv") }
-  OPTIONAL { ?type rdfs:label ?typeLabelMul FILTER(LANG(?typeLabelMul) = "mul") }
   BIND(COALESCE(?typeLabelSpecial, ?typeLabelEn, ?typeLabelSv, ?typeLabelMul, STR(?type)) AS ?typeLabel)
 } ORDER BY LCASE(STR(?typeLabel)) LCASE(STR(?orgLabel))
